@@ -76,13 +76,13 @@ Now, Python and the bot are installed and configured. All you have to do is <a h
 
 <li>If your CUDA version is earlier than 11.3, try to update it at the <a href="https://developer.nvidia.com/cuda-downloads">NVIDIA website</a>.
 
-<li>Then type one of these commands to install PyTorch (may require the<code>sudo</code> command on Linux, or administrator privileges for Windows):<br /><br />
+<li>Then type one of these commands to install PyTorch (may require the <code>sudo</code> command on Linux, or administrator privileges for Windows):<br /><br />
 <pre><code>pip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio===0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html</code></pre>
 <pre><code>pip3 install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio===0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html</code></pre>
-<p>Or select one of the commands [here](https://pytorch.org/get-started/locally/) depending on your computer.  
-<br /><i>Previous versions of PyTorch with older CUDA version: https://pytorch.org/get-started/previous-versions/</i></p>
+<p>Or select one of the commands <a href="https://pytorch.org/get-started/locally/">here</a> depending on your computer.  
+<br /><i><a href="https://pytorch.org/get-started/previous-versions/">Previous versions of PyTorch</a> with older CUDA version.</i></p>
 
-<li>Install the required modules for the reCAPTCHA solver typing one of these commands (may require ``sudo`` on Linux and administrator privileges for Windows):<br /><br />
+<li>Install the required modules for the reCAPTCHA solver typing one of these commands (may require the <code>sudo</code> command on Linux, or administrator privileges for Windows):<br /><br />
 <pre><code>pip install -r requirements_recaptcha.txt</code></pre>
 <pre><code>pip3 install -r requirements_recaptcha.txt</code></pre>
 <pre><code>python -m pip install -r requirements_recaptcha.txt</code></pre>
