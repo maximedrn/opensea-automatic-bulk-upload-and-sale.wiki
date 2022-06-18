@@ -54,4 +54,37 @@ If the pip module is not installed, follow this <a href="https://pip.pypa.io/en/
 </ul>
 
 
-Now, Python and the bot are installed and configured. All you have to do is <a href="Creation-of-the-metadata-file">create your metadata file</a> or before that, <a href="">install and configure the reCAPTCHA solver with Yolov5x6</a> <i><strong>(not recommended for beginners - other reCAPTCHA solver services are available)</strong></i>.
+Now, Python and the bot are installed and configured. All you have to do is <a href="Creation-of-the-metadata-file">create your metadata file</a> or before that, <a href="#configuration-of-the-recaptcha-solver-using-yolov5x6">install and configure the reCAPTCHA solver with Yolov5x6</a> <i><strong>(not recommended for beginners - other reCAPTCHA solver services are available)</strong></i>.
+
+
+<br />
+<h2>Configuration of the reCAPTCHA solver using Yolov5x6</h2>
+
+<p>➜ <i>Yolov5x6 and RealESRGAN, ignore this if you use the 2Captcha solver, the <a href="reCAPTCHA-Bypasser">reCAPTCHA bypasser</a> or the manual solution.</i>
+<br />➜ <i>Only available for Windows and Linux users.</i></p>
+
+<li>You will <strong>need a one of these graphics card (GPU)</strong>:
+<ul>
+<li>GTX 1080.</li>
+<li>RTX 2060, RTX 2070, RTX 2080.</li>
+<li>RTX 2050, RTX 3060, RTX 3070, RTX 3080, RTX 3090.</li>
+<li>Any Ti version of these graphics cards.</li>
+</ul>
+
+<li>Open a command prompt and type this command to check your CUDA version (it must be 11.6 or higher):<br /><br />
+<pre><code>nvidia-smi</code></pre>
+
+<li>If your CUDA version is earlier than 11.3, try to update it at the <a href="https://developer.nvidia.com/cuda-downloads">NVIDIA website</a>.
+
+<li>Then type one of these commands to install PyTorch (may require the<code>sudo</code> command on Linux, or administrator privileges for Windows):<br /><br />
+<pre><code>pip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio===0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html</code></pre>
+<pre><code>pip3 install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio===0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html</code></pre>
+<p>Or select one of the commands [here](https://pytorch.org/get-started/locally/) depending on your computer.  
+<br /><i>Previous versions of PyTorch with older CUDA version: https://pytorch.org/get-started/previous-versions/</i></p>
+
+<li>Install the required modules for the reCAPTCHA solver typing one of these commands (may require ``sudo`` on Linux and administrator privileges for Windows):<br /><br />
+<pre><code>pip install -r requirements_recaptcha.txt</code></pre>
+<pre><code>pip3 install -r requirements_recaptcha.txt</code></pre>
+<pre><code>python -m pip install -r requirements_recaptcha.txt</code></pre>
+<pre><code>python3 -m pip install -r requirements_recaptcha.txt</code></pre>
+<pre><code>py -m pip install -r requirements_recaptcha.txt</code></pre>
