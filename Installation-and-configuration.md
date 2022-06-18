@@ -1,4 +1,4 @@
-<h3>Installation of Python</h3>
+<h2>Installation of Python</h2>
 
 <ul>
 
@@ -20,7 +20,7 @@ If the pip module is not installed, follow this <a href="https://pip.pypa.io/en/
 </ul>
 
 
-<h3>Installation and configuration of the bot</h3>
+<h2>Installation and configuration of the bot</h2>
 
 <ul>
 
