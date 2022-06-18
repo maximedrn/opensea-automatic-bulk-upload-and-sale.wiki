@@ -96,13 +96,13 @@ Using the <strong>File Compatibilizer and Converter</strong>, you can <strong>co
 
 <h2>Changelog</h2>
 
-<h3>Versions 1.1.0 and 1.1.1:</h3>
+<h3>Versions 1.1.0 and 1.1.1</h3>
 <ul>
 <li>Added the Hashlips Art Engine files conversion.</li>
 <li>It no longer reads the <code>_metadata.json</code> file.</li>
 </ul>
 
-<h3>Version 1.0.0:</h3>
+<h3>Version 1.0.0</h3>
 <ul>
 <li>Initial commit.</li>
 </ul>
