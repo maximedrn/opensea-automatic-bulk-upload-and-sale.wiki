@@ -22,3 +22,9 @@
 </ul>
 </li>
 </ul>
+
+<h3>Contact</h3>
+<ul>
+<li>Telegram: <a href="https://t.me/maximedrn">https://t.me/maximedrn</a></li>
+<li>E-mail: <a href="mailto:maxime_drean@yahoo.com">maxime_drean@yahoo.com</a></li>
+</ul>
