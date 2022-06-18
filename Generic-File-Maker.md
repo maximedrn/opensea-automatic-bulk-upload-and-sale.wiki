@@ -135,7 +135,7 @@ This is the way <code>"increment": "number",</code> will work.
 <li>Added a start value for incrementing.</li>
 </ul>
 
-<h3>Versions 1.2.0 to 1.2.2</h3>
+<h3>Version 1.1.0</h3>
 <ul>
 <li>Added support for preview file in the generic file.</li>
 <li>Fixed the problem of <code>unlockable_content</code> set to <code>false</code> when set to <code>true</code> in the data file.</li>
