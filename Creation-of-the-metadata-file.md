@@ -2,7 +2,7 @@
 
 <li><strong>Required value includes a <code>*</code>.</strong></li>
 
-<li><strong>Mandatory value are in brackets - the case in which it is mandatory is explained.</strong></li>
+<li><strong>The case in which a value is mandatory is in brackets.</strong></li>
 
 
 <h3><code>Upload and Sale</code> metadata file</h3>
