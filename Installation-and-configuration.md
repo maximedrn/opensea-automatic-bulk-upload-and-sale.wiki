@@ -1,10 +1,6 @@
 <br />
 <p align="center">
-
-<a href="https://ibb.co/C7CMp14">
 <img src="https://i.ibb.co/HzwxLFR/python.png" alt="Python illustration">
-</a>
-
 </p>
 
 <hr />
