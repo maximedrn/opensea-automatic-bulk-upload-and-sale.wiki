@@ -38,7 +38,7 @@ Using the <strong>File Compatibilizer and Converter</strong>, you can <strong>co
 
 <ul>
 
-<li>Before proceeding to these steps, make sure that <a href="../Installation-and-configuration##installation-of-python">Python is installed</a>.</li>
+<li>Before proceeding to these steps, make sure that <a href="Installation-and-configuration#installation-of-python">Python is installed</a>.</li>
 
 <li><strong>Extract the tool folder from the ZIP archive file. Make sure all files are in the same parent folder.</strong></li>
 
