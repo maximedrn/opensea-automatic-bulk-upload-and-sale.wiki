@@ -112,5 +112,5 @@ Now, Python and the bot are installed and configured. All you have to do is <a h
 </ul>
 <li>If you selected the automatic reCAPTCHA solver using Yolov5, 2 files will be downloaded:
 <li><code>realesrgan/RealESRGAN_x4plus.pth</code>: 63.9 MB. Available <a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/releases/tag/RealESRGAN">here</a> if the download fails.</li>
-<li><code>yolov5/yolov5x6.pt</code>: 269 MB. Available </a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/releases/tag/Yolov5x6">here</a> if the download fails.</li>
+<li><code>yolov5/yolov5x6.pt</code>: 269 MB. Available <a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/releases/tag/Yolov5x6">here</a> if the download fails.</li>
 </ul>
