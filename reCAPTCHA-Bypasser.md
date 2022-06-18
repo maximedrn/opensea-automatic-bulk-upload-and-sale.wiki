@@ -28,7 +28,7 @@ Using the <strong>reCAPTCHA Bypasser</strong>, you can <strong>instantly solve r
 
 <li>Before proceeding to these steps, make sure that <a href="Installation-and-configuration#installation-of-python">Python is installed</a>.</li>
 
-<li><strong>Extract the <code>no_captcha.py</code>file from the ZIP archive file.</strong></li>
+<li><strong>Extract the <code>no_captcha.py</code> file from the ZIP archive file.</strong></li>
 
 <li>Place it in this directory of the bot: <a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/tree/master/app/services/solvers"><code>opensea-automatic-bulk-upload-and-sale/app/services/solvers/</code></a>.</li>
 
