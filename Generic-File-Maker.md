@@ -1,8 +1,8 @@
 <br />
 <p align="center">
 
-<a href="https://ibb.co/7pgChKN">
-<img src="https://i.ibb.co/c8b3qQX/Copie-de-File-Compatibilizer-Converter-modified.png" alt="Generic File Maker">
+<a href="https://ibb.co/LPMhjsW">
+<img src="https://i.ibb.co/b3xRwGZ/generic-file-maker.png" alt="Generic File Maker">
 </a>
 <br /><br /><strong>This tool can be <a href="https://maximedrn.gumroad.com/l/opensea-generic-file">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
 <br /><i>If you cannot purchase on Gumroad or if you want to pay using crypto-currencies,
