@@ -1,7 +1,7 @@
 <br />
 <p align="center">
 
-<a href="https://ibb.co/m8nkJKc">
+<a href="https://maximedrn.gumroad.com/l/opensea-file-compatibilizer">
 <img src="https://i.ibb.co/xHnWhb7/file-compatibilizer-and-converter.png" alt="File Compatibilizer & Converter">
 </a>
 <br /><br /><strong>This tool can be <a href="https://maximedrn.gumroad.com/l/opensea-file-compatibilizer">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
