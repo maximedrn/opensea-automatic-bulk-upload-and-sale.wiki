@@ -1,8 +1,8 @@
 <br />
 <p align="center">
 
-<a href="https://ibb.co/p1qzDtv">
-<img src="https://i.ibb.co/VL6Sy7W/python-classic-modified.png" alt="Python illustration">
+<a href="https://ibb.co/C7CMp14">
+<img src="https://i.ibb.co/HzwxLFR/python.png" alt="Python illustration">
 </a>
 
 </p>
