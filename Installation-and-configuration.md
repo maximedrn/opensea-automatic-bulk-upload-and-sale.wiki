@@ -88,3 +88,29 @@ Now, Python and the bot are installed and configured. All you have to do is <a h
 <pre><code>python -m pip install -r requirements_recaptcha.txt</code></pre>
 <pre><code>python3 -m pip install -r requirements_recaptcha.txt</code></pre>
 <pre><code>py -m pip install -r requirements_recaptcha.txt</code></pre>
+
+
+<br />
+<h2>How to run the bot?</h2>
+
+<li><strong>Open a command prompt as administrator</strong> and type this command <i>(change the path with your own)</i>:<br /><br />
+<pre><code>cd "path/to/opensea-automatic-bulk-upload-and-sale/"</code></pre>
+<i>Example for the path: <code>"C:/Users/Administrator/Desktop/opensea-automatic-bulk-upload-and-sale/"</code></i></li>
+</li>
+
+<li>Then, in the same command prompt, <strong>type one of these commands</strong> <i>(may require the <code>sudo</code> command on macOS and Linux)</i>:<br /><br />
+<pre><code>python main.py</code></pre>
+<pre><code>python3 main.py</code></pre>
+</li>
+
+<li>Choose your wallet, type your credentials, select the action, reCAPTCHA solver, webdriver and metadata file.</li>
+
+<li>Then it will download a webdriver according to your choice and your browser version.
+<ul>
+<li>If the download fails, you can download the <a href="https://chromedriver.chromium.org/downloads">ChromeDriver</a> / <a href="https://github.com/mozilla/geckodriver/releases">GeckoDriver</a> according to your Google Chrome / Mozilla Firefox browser version.</li>
+<li>To know the version of your browser, consult these websites: <a href="https://www.whatismybrowser.com/detect/what-version-of-chrome-do-i-have">Google Chrome</a> - <a href="https://www.whatismybrowser.com/detect/what-version-of-firefox-do-i-have">Mozilla Firefox</a></li>
+</ul>
+<li>If you selected the automatic reCAPTCHA solver using Yolov5, 2 files will be downloaded:
+<li><code>realesrgan/RealESRGAN_x4plus.pth</code>: 63.9 MB. Available <a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/releases/tag/RealESRGAN">here</a> if the download fails.</li>
+<li><code>yolov5/yolov5x6.pt</code>: 269 MB. Available </a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/releases/tag/Yolov5x6">here</a> if the download fails.</li>
+</ul>
