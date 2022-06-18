@@ -1,3 +1,14 @@
+<br />
+<p align="center">
+
+<a href="https://ibb.co/p1qzDtv">
+<img src="https://i.ibb.co/VL6Sy7W/python-classic-modified.png" alt="Python illustration">
+</a>
+
+</p>
+
+<hr />
+
 <h2>Installation of Python</h2>
 
 <ul>
@@ -19,7 +30,7 @@ If the pip module is not installed, follow this <a href="https://pip.pypa.io/en/
 
 </ul>
 
-
+<br />
 <h2>Installation and configuration of the bot</h2>
 
 <ul>
