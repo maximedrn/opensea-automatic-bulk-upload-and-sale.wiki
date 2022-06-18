@@ -1,3 +1,4 @@
+<br />
 <h2>Installation of Python</h2>
 
 <ul>
