@@ -1,7 +1,7 @@
 <br />
 <p align="center">
 
-<a href="https://ibb.co/LPMhjsW">
+<a href="https://maximedrn.gumroad.com/l/opensea-generic-file">
 <img src="https://i.ibb.co/b3xRwGZ/generic-file-maker.png" alt="Generic File Maker">
 </a>
 <br /><br /><strong>This tool can be <a href="https://maximedrn.gumroad.com/l/opensea-generic-file">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
