@@ -47,4 +47,4 @@ If the pip module is not installed, follow this <a href="https://pip.pypa.io/en/
 </ul>
 
 
-Now, Python and the bot are installed and configured. All you have to do is <a href="">create your metadata file</a> or before that, <a href="">install and configure the reCAPTCHA solver with Yolov5x6</a> <i><strong>(not recommended for beginners - other reCAPTCHA solver services are available)</strong></i>.
+Now, Python and the bot are installed and configured. All you have to do is <a href="Creation-of-the-metadata-file">create your metadata file</a> or before that, <a href="">install and configure the reCAPTCHA solver with Yolov5x6</a> <i><strong>(not recommended for beginners - other reCAPTCHA solver services are available)</strong></i>.
