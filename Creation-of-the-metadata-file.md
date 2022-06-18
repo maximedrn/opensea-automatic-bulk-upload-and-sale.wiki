@@ -1,5 +1,3 @@
-<h2>Creation of the metadata file</h2>
-
 <li><strong>Required value includes a <code>*</code>.</strong></li>
 
 <li><strong>The case in which a value is mandatory is in brackets.</strong></li>
