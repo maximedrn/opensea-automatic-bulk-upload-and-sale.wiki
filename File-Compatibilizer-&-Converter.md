@@ -17,7 +17,7 @@
 
 <p>
 Using the <strong>File Compatibilizer and Converter</strong>, you can <strong>convert all JSON files generated with the <a href="https://github.com/HashLips/hashlips_art_engine">HashLips Art Engine</a> tool into a single compatible file</strong>. The tool ignores the file named <code>_metadata.json</code> and focuses on all other files listed. It <strong>retrieves each of the information containing them such as attributes</strong> and properties and adds them into a single file.
-<p>
+</p>
 
 <p>Moreover, in case you decided to create your file manually or with another script and you forgot some mandatory details, it is possible to add them automatically.
 <br>On the other hand, if your file contains all the necessary details but they are not in the right order, it is possible to automatically <strong>rearrange them so that the file is readable and compatible</strong>.</p>
