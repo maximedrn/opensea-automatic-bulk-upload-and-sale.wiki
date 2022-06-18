@@ -29,7 +29,7 @@ Using the <strong>Generic File Maker</strong>, you can <strong>complete your JSO
 
 <ul>
 
-<li>Before proceeding to these steps, make sure that <a href="../Installation-and-configuration#installation-of-python">Python is installed</a>.</li>
+<li>Before proceeding to these steps, make sure that <a href="Installation-and-configuration#installation-of-python">Python is installed</a>.</li>
 
 <li><strong>Extract the tool folder from the ZIP archive file. Make sure all files are in the same parent folder.</strong></li>
 
