@@ -1,4 +1,6 @@
-<a href="https://ibb.co/zhg5PmZ">
-<img src="https://i.ibb.co/tM6hYHD/unnamed-modified.png" alt="2Captcha" width="10%">
-<h1>2Captcha<h1>
-</a>
+<ul>
+<li><strong>Sign up on <a href="https://opensea.io/">OpenSea</a></strong>.</li>
+<li><strong>Sign up on <a href="https://metamask.io/">MetaMask</a></strong>.</li>
+<li><strong>Sign up on <a href="https://www.coinbase.com/join/dran_n7">Coinbase</a></strong> (affiliate link).</li>
+<li><strong>Sign up on <a href="https://2captcha.com?from=13853725">2Captcha</a></strong> (affiliate link).</li>
+</ul>
