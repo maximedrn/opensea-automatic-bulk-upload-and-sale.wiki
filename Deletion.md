@@ -15,8 +15,7 @@
 
 <h2>What does this tool do?</h2>
 
-<p>
-Using the <strong>Deletion</strong> tool, you can <strong></strong>.</p>
+<p>Using the <strong>Deletion</strong> tool, you can <strong></strong> delete any NFT on OpenSea. It is compatible with the <a href="https://maximedrn.gumroad.com/l/opensea-collection-scraper">Collection Scraper</a> which creates files for duplicated NFTs or for an entire collection.</p>
 
 
 <h2>Installation of this tool</h2>
