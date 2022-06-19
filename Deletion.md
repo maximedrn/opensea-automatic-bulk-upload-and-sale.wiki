@@ -54,9 +54,9 @@ The metadata file structure for this tool works exactly like a <code>Sale Only</
 <td><strong>NFT URL * </strong></td>
 <td>String</td>
 <td></td>
-<td>"nft_url": "https://opensea.io/assets/matic/..."</td>
-<td>https://opensea.io/assets/ethereum/...</td>
-<td>https://opensea.io/assets/matic/...</td>
+<td><code>"nft_url": "https://opensea.io/assets/matic/..."</code></td>
+<td><code>https://opensea.io/assets/ethereum/...</code></td>
+<td><code>https://opensea.io/assets/matic/...</code></td>
 </tr>
 </tbody>
 </table>
