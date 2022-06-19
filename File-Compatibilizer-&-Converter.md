@@ -89,7 +89,7 @@ Using the <strong>File Compatibilizer and Converter</strong>, you can <strong>co
 <li>Your metadata file is now generated in the <code>data/</code> folder of the tool folder.</li>
 
 <li>If you have converted JSON metadata files generated with the HashLips Art Engine, your file is incomplete and needs to be completed with more details.
-<br />You can use the <a href=""><strong>Generic File Maker</strong></a> tool.</li>
+<br />You can use the <a href="Generic-File-Maker"><strong>Generic File Maker</strong></a> tool.</li>
 
 </ul>
 
