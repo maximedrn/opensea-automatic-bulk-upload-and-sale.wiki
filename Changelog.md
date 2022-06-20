@@ -2,6 +2,11 @@
 
 <hr />
 
+<h3>Version 1.8.3</h3>
+<ul>
+<li>Fixed an error with SLL when checking for the bot version.</li>
+</ul>
+
 <h3>Version 1.8.2</h3>
 <ul>
 <li>Fixed properties, levels and stats when saving the file automatically.</li>
@@ -58,7 +63,7 @@
 <ul>
 <li>Fixed the problem when the Webdriver-Manager module could not download a webdriver and created an infinite loop because of a missing function return.</li>
 <li>Added the display of an error when something goes wrong when starting the webdriver.</li>
-<li>Added a file to order your file according to the name of your NFTs, this is useful when you want to complete your file with the <a href="#generic-file-maker">Generic File Maker</a>.  </li>
+<li>Added a file to order your file according to the name of your NFTs, this is useful when you want to complete your file with the <a href="Generic-File-Maker">Generic File Maker</a>.  </li>
 </ul>
 
 <h3>Version 1.7.13</h3>
@@ -82,7 +87,7 @@
 <ul>
 <li>Added line break support for description (add a <code>\n</code> to break the line).</li>
 <li>Minor fixes.</li>
-<li>Added support with the new version of the <a href="#multiprocessing">Multiprocessing</a> tool.</li>
+<li>Added support with the new version of the <a href="Multiprocessing">Multiprocessing</a> tool.</li>
 </ul>
 
 <h3>Version 1.7.9</h3>
@@ -109,7 +114,7 @@
 
 <h3>Version 1.7.5</h3>
 <ul>
-<li>Added support for the <a href="#deletion">OpenSea Deletion</a> tool.</li>
+<li>Added support for the <a href="Deletion">OpenSea Deletion</a> tool.</li>
 <li>Minor fixes about the listing part.</li>
 </ul>
 
@@ -122,7 +127,7 @@
 
 <h3>Version 1.7.3</h3>
 <ul>
-<li>Added support for a new <a href="#recaptcha-bypasser">reCAPTCHA ~solver~ bypasser</a> exploit.</li>
+<li>Added support for a new <a href="reCAPTCHA-ypasser">reCAPTCHA bypasser</a> exploit.</li>
 </ul>
 
 <h3>Versions 1.7.2 and 1.7.2.1</h3>
