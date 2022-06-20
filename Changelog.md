@@ -2,6 +2,14 @@
 
 <hr />
 
+<h3>Version 1.8.4</h3>
+<ul>
+<li>Fixed the private key import on the GeckoDriver.</li>
+<li>Fixed the Ethereum contract signature on the ChromeDriver.</li>
+<li>Fixed the login to MetaMask on the GeckoDriver.</li>
+<li>Improved the login to MetaMask on the ChromeDriver.</li>
+</ul>
+
 <h3>Version 1.8.3</h3>
 <ul>
 <li>Fixed an error with SLL when checking for the bot version.</li>
