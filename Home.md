@@ -1,8 +1,7 @@
 <h1 align="center">Automatically and massively upload and list your non-fungible tokens on the OpenSea marketplace using Python Selenium.</h1>
 
 <p align="center"><i>A Selenium Python bot to automatically and bulky upload and list your NFTs on OpenSea
-<br />All metadata integrated - Ethereum and Polygon supported - reCAPTCHA solver services included.</i>
-<br><strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/wiki/Changelog#version-182">Version 1.8.2</a> (June 16, 2022).</strong></p>
+<br />All metadata integrated - Ethereum and Polygon supported - reCAPTCHA solver services included.</i></p>
 
 <div align="center"><hr width="30%" /></div>
 
