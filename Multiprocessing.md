@@ -63,6 +63,16 @@
 
 <h2>Changelog</h2>
 
+<h3>Version 1.3.0</h3>
+<ul>
+<li>Add a complete support for MacOS and Linux.</li>
+</ul>
+
+<h3>Versions 1.2.0 and 1.2.1</h3>
+<ul>
+<li>Minor fixes.</li>
+</ul>
+
 <h3>Version 1.1.0</h3>
 <ul>
 <li>You can now choose the amount of processes you want to run simultaneously (between 1 and 5).</li>
