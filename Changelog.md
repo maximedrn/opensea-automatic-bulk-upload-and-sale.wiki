@@ -1,4 +1,4 @@
-<p align="center">In order to use have the best experience and performance with this tool, make sure to use the latest version.</p>
+<p align="center">In order to have the best experience and performance with this tool, make sure to use the latest version.</p>
 
 <hr />
 
