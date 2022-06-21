@@ -106,8 +106,7 @@ Now, Python and the bot are installed and configured. All you have to do is <a h
 </li>
 
 <li>Select the action and your file, choose your wallet, your reCAPTCHA solver and a WebDriver.
-<br />Type your credentials <strong>or</strong>the Google Chrome's path to the <code>User Data/</code> folder and your Profile name (default is <code>Default</code>).
-<br /><strong>The path to the <code>User Data/</code> folder can be found <a href="https://chromium.googlesource.com/chromium/src/+/master/docs/user_data_dir.md">here</a></strong></li>
+<br />Type your credentials <strong>or</strong> <a href="Home#how-to-use-the-custom-google-chrome">set your custom Google Chrome</a>.</li>
 
 <li>Then it will download a WebDriver according to your choice and your browser version.
 <ul>
