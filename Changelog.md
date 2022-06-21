@@ -2,6 +2,12 @@
 
 <hr />
 
+<h3>Version 1.9.0</h3>
+<ul>
+<li>You can now use this bot with your own Google Chrome profile, without the need to import your wallet. It only requires your password.</li>
+<li>Changing the way credentials are stored from different files into a single JSON file.</li>
+</ul>
+
 <h3>Version 1.8.4</h3>
 <ul>
 <li>Fixed the private key import on the GeckoDriver.</li>
