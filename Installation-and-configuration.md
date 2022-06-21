@@ -105,9 +105,11 @@ Now, Python and the bot are installed and configured. All you have to do is <a h
 <pre><code>python3 main.py</code></pre>
 </li>
 
-<li>Choose your wallet, type your credentials, select the action, reCAPTCHA solver, webdriver and metadata file.</li>
+<li>Select the action and your file, choose your wallet, your reCAPTCHA solver and a WebDriver.
+<br />Type your credentials <strong>or</strong>the Google Chrome's path to the <code>User Data/</code> folder and your Profile name (default is <code>Default</code>).
+<br /><strong>The path to the <code>User Data/</code> folder can be found <a href="https://chromium.googlesource.com/chromium/src/+/master/docs/user_data_dir.md">here</a></strong></li>
 
-<li>Then it will download a webdriver according to your choice and your browser version.
+<li>Then it will download a WebDriver according to your choice and your browser version.
 <ul>
 <li>If the download fails, you can download the <a href="https://chromedriver.chromium.org/downloads">ChromeDriver</a> / <a href="https://github.com/mozilla/geckodriver/releases">GeckoDriver</a> according to your Google Chrome / Mozilla Firefox browser version.</li>
 <li>To know the version of your browser, consult these websites: <a href="https://www.whatismybrowser.com/detect/what-version-of-chrome-do-i-have">Google Chrome</a> - <a href="https://www.whatismybrowser.com/detect/what-version-of-firefox-do-i-have">Mozilla Firefox</a></li>
