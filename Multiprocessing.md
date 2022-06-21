@@ -83,3 +83,8 @@
 <ul>
 <li>Initial commit.</li>
 </ul>
+
+<h2>Purchase</h2>
+
+<p>This tool is available on Gumroad as an add-on. <strong><a href="https://maximedrn.gumroad.com/l/opensea-multiprocessing">Purchase this tool</a></strong>.
+<br /><i>Make sure the bot works on your system before purchasing any tools.</i></p>
