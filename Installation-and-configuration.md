@@ -62,7 +62,7 @@ Now, Python and the bot are installed and configured. All you have to do is <a h
 <br />
 <h2>Configuration of the reCAPTCHA solver using Yolov5x6</h2>
 
-<p>➜ <i>Yolov5x6 and RealESRGAN, ignore this if you use the 2Captcha solver, the <a href="reCAPTCHA-Bypasser">reCAPTCHA bypasser</a> or the manual solution.</i>
+<p>➜ <i>Yolov5x6 and RealESRGAN, ignore this if you use the <a href="https://2captcha.com/?from=13853725">2Captcha solver</a> (affiliate link), the <a href="reCAPTCHA-Bypasser">reCAPTCHA bypasser</a> or the manual solution.</i>
 <br />➜ <i>Only available for Windows and Linux users.</i></p>
 
 <li>You will <strong>need a one of these graphics card (GPU)</strong>:
