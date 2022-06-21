@@ -4,11 +4,13 @@
 <a href="https://maximedrn.gumroad.com/l/opensea-no-recaptcha">
 <img src="https://i.ibb.co/wykhzMX/recaptcha-bypasser.png" alt="reCAPTCHA Bypasser">
 </a>
-<br /><br /><strong>This tool can be <a href="https://maximedrn.gumroad.com/l/no-recaptcha">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
+</p>
+
+<p align="center">
+<strong>This tool can be <a href="https://maximedrn.gumroad.com/l/no-recaptcha">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
 <br /><i>If you cannot purchase on Gumroad or if you want to pay using crypto-currencies,
 <br />contact me on <a href="https://t.me/maximedrn">Telegram</a> or send me an email at <a href="mailto:maxime_drean@yahoo.com">maxime_drean@yahoo.com</a>.
-<br /><br />
-
+<br />
 </p>
 
 <hr />
@@ -44,7 +46,17 @@ Using the <strong>reCAPTCHA Bypasser</strong>, you can <strong>instantly solve r
 
 <h2>Changelog</h2>
 
+<h3>Version 1.1.0</h3>
+<ul>
+<li>Minor correction that improves the speed of the solver.</li>
+</ul>
+
 <h3>Version 1.0.0</h3>
 <ul>
 <li>Initial commit.</li>
 </ul>
+
+<h2>Purchase</h2>
+
+<p>This tool is available on Gumroad as an add-on. <strong><a href="https://maximedrn.gumroad.com/l/opensea-no-recaptcha">Purchase this tool</a></strong>.
+<br /><i>Make sure the bot works on your system before purchasing any tools.</i></p>
