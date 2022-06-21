@@ -5,7 +5,7 @@
 
 <h3 align="center">Services and add-ons</h2>
 
-<p align="center"><a href="https://fr.fiverr.com/maximedrn/help-you-for-the-upload-and-sale-bot">I will help you for the Upload and Sale bot</a> on Fiverr</p>
+<p align="center"><a href="https://fiverr.com/maximedrn/help-you-for-the-upload-and-sale-bot">I will help you for the Upload and Sale bot</a> on Fiverr</p>
 
 <p align="center"><a href="https://maximedrn.gumroad.com/l/opensea-file-compatibilizer">File Compatibilizer & Converter</a> &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://maximedrn.gumroad.com/l/opensea-generic-file">Generic File Maker</a> &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://maximedrn.gumroad.com/l/opensea-collection-scraper">Collection Scraper</a> &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://maximedrn.gumroad.com/l/opensea-multiprocessing">Multiprocessing</a>
 <br /><a href="https://maximedrn.gumroad.com/l/opensea-no-recaptcha">reCAPTCHA Bypasser</a> &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://maximedrn.gumroad.com/l/opensea-no-recaptcha-demo">reCAPTCHA Bypasser (Demo)</a> &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://maximedrn.gumroad.com/l/opensea-deletion">Deletion</a></p>
