@@ -18,6 +18,8 @@
 
 <h2>Introduction</h2>
 
+<p><strong>Video demonstration of this tool in action available <a href="https://www.youtube.com/watch?v=Xph_sjbWoyE">here</a>.</strong></p>
+
 <p>Since February 2022, OpenSea has added a reCAPTCHA solution for every upload. It takes time and it's exhausting but I found the solution that will allow you to get through it. Since their introduction, <strong>reCAPTCHAs on OpenSea have a flaw</strong>, which can be exploited <strong>without the OpenSea team knowing that you are using this exploit</strong>.</p>
 
 
