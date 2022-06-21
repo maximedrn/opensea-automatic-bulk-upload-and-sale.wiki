@@ -21,7 +21,7 @@
 <li>Correction of the <code>divide.py</code> file.</li>
 </ul>
 
-<h3>Versions 1.8.1 and 1.8.1.1</h3>
+<h3>Version 1.8.1</h3>
 <ul>
 <li>Added a feature to check if a red error message is displayed at the bottom right of the screen during listing.</li>
 <li>You can now choose the number of failures allowed by the bot (edit the <code>app/utils/const.py</code> file).</li>
@@ -33,7 +33,7 @@
 <li>Add a version check at the beginning of the bot.</li>
 </ul>
 
-<h3>Versions 1.7.19 to 1.7.19.3</h3>
+<h3>Version 1.7.19</h3>
 <ul>
 <li>Generated metadata files are now saved in a JSON format.</li>
 <li>Metadata files generated from an &quot;Upload and Sale&quot; used for an &quot;Upload only&quot; are now fully completed.</li>
@@ -55,7 +55,7 @@
 <li>Metadata files no longer appear with the full path.</li>
 </ul>
 
-<h3>Versions 1.7.16 and 1.7.16.1</h3>
+<h3>Version 1.7.16</h3>
 <ul>
 <li>Fixed the duration problem with the <code>[&quot;DD-MM-YYYY&quot;, &quot;DD-MM-YYYY&quot;]</code> format.</li>
 <li>Created a specific function for the 404 page error.</li>
@@ -80,7 +80,7 @@
 <li>Added a file to split your metadata file when you want to restart the process after stopping it.</li>
 </ul>
 
-<h3>Versions 1.7.12 and 1.7.12.1</h3>
+<h3>Version 1.7.12</h3>
 <ul>
 <li>Fixed the listing problems. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/300">#300</a></strong>.</li>
 </ul>
@@ -183,19 +183,19 @@
 <li>Fixed the problem with downloading the pre-trained file (<code>urllib.error.URLError: urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate</code>) by changing the download method.</li>
 </ul>
 
-<h3>Versions 1.6.10 and 1.6.10.1</h3>
+<h3>Version 1.6.10</h3>
 <ul>
 <li>Fixed restarting the upload or sale when it fails the first time. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/253">#253</a></strong>.</li>
 <li>Minor correction concerning the connection to OpenSea: the bot made the browser restart instead of trying a second time.</li>
 </ul>
 
-<h3>Versions 1.6.9 to 1.6.9.3</h3>
+<h3>Version 1.6.9</h3>
 <ul>
 <li>Added a new feature for collections. You can now use the URL format of your collection. This can solve the problem of collections not being found or clicked in the  list.<br>From <code>Crypto Parrot NFTs</code> to <code>crypto-parrot-nfts</code>, depending on the URL of your collection: <code>https://opensea.io/collection/crypto-parrot-nfts/</code>.</li>
 <li>Minor fixes about version 1.6.9.</li>
 </ul>
 
-<h3>Versions 1.6.8 and 1.6.8.1</h3>
+<h3>Version 1.6.8</h3>
 <ul>
 <li>Added support for the 2Captcha API. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/239">#239</a></strong>.</li>
 <li>Minor fixes.</li>
@@ -400,11 +400,6 @@ Note: Firefox may be unstable and some features may work differently or not at a
 <li>Possibility to set a price for each NFT added.<br>➜ 1+ supplies and Polygon blockchain support added.</li>
 <li>Supply input issue fixed.</li>
 <li>Calendar method improved.</li>
-</ul>
-
-<h3>Version 1.2.0-alpha</h3>
-<ul>
-<li>Possibility to set a price for each NFT added.</li>
 </ul>
 
 <h3>Version 1.1.0</h3>
