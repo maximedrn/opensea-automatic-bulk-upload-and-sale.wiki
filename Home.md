@@ -156,3 +156,8 @@
 </ul></p>
 
 <p><strong>Watch this <a href="https://www.youtube.com/watch?v=oSqIqbuFnn0">video</a> on YouTube, it explains step by step the process to convert and fill your metadata file.</strong></p>
+
+<h3>How toc use the custom Google Chrome?</h3>
+
+<p>First of all, you need the path to <code>User Data/</code> folder which can be found <a href="https://chromium.googlesource.com/chromium/src/+/master/docs/user_data_dir.md#Default-Location">here</a> depending on your operating system, and the Profile name (default is <code>Default</code>).</strong>
+<br />Then, make sure <strong>the browser and all its tabs are closed</strong>.</p>
