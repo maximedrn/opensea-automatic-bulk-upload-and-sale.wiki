@@ -3,6 +3,8 @@
 <img src="https://i.ibb.co/HzwxLFR/python.png" alt="Python illustration">
 </p>
 
+<p align="center"><strong>In addition to this documentation, you can watch this <a href="https://www.youtube.com/watch?v=jtERa6i9e1k">video</a> on YouTube.</strong></p>
+
 <hr />
 
 <h2>Installation of Python</h2>
