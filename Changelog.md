@@ -138,7 +138,7 @@
 <li>Added support for a new <a href="reCAPTCHA-ypasser">reCAPTCHA bypasser</a> exploit.</li>
 </ul>
 
-<h3>Versions 1.7.2 and 1.7.2.1</h3>
+<h3>Version 1.7.2</h3>
 <ul>
 <li>Modification of the <code>main.py</code> file to make it more compatible with the new future tools.</li>
 <li>Fixed <code>list index out of range</code> error with unlockable content.</li>
