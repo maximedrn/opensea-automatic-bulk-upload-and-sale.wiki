@@ -2,6 +2,12 @@
 
 <hr />
 
+<h3>Version 1.9.2</h3>
+<ul>
+<li>Replaced <code>Keys.ENTER</code> by <code>Keys.RETURN</code> to make the toggle button switchable on MacOS.</li>
+<li>Added a value checker for the date due to the different format of OpenSea (<code>DD-MM-YYYY</code> or <code>MM-DD-YYYY</code>).</li>
+</ul>
+
 <h3>Version 1.9.1</h3>
 <ul>
 <li>Fixed the <code>clear_text()</code> method for Linux systems.</li>
