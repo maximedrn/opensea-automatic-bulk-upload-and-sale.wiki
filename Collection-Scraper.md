@@ -81,6 +81,12 @@ A <code>node_modules/</code> folder should be created.</li>
 
 <h2>Changelog</h2>
 
+<h3>Versions 1.5.0 and 1.5.1</h3>
+<ul>
+<li>It now displays the number of items retrieved.</li>
+<li>Change of a value that has been modified by OpenSea.</li>
+</ul>
+
 <h3>Versions 1.4.0 and 1.4.1</h3>
 <ul>
 <li>Important fixes and improvements</li>
