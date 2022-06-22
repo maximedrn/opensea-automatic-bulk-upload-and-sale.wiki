@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-<strong>This tool can be <a href="https://maximedrn.gumroad.com/l/no-recaptcha">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
+<strong>This tool can be <a href="https://maximedrn.gumroad.com/l/opensea-no-recaptcha">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
 <br /><i>If you cannot purchase on Gumroad or if you want to pay using crypto-currencies,
 <br />contact me on <a href="https://t.me/maximedrn">Telegram</a> or send me an email at <a href="mailto:maxime_drean@yahoo.com">maxime_drean@yahoo.com</a>.
 <br />
