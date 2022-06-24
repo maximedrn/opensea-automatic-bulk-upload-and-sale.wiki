@@ -2,6 +2,11 @@
 
 <hr />
 
+<h3>Version 1.9.3</h3>
+<ul>
+<li>Fixed the value checker for the different duration format.</li>
+</ul>
+
 <h3>Version 1.9.2</h3>
 <ul>
 <li>Replaced <code>Keys.ENTER</code> by <code>Keys.RETURN</code> to make the toggle button switchable on MacOS.</li>
