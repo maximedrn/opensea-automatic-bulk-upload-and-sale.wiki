@@ -2,6 +2,11 @@
 
 <hr />
 
+<h3>Version 1.9.4</h3>
+<ul>
+<li>Added a function that checks if the NFT is already listed or not for the </code>Sale Only<code>.</li>
+</ul>
+
 <h3>Version 1.9.3</h3>
 <ul>
 <li>Fixed the value checker for the different duration format.</li>
