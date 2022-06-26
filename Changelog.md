@@ -5,6 +5,7 @@
 <h3>Version 1.9.5</h3>
 <ul>
 <li>Added an exception to not stop the bot when it fails to save the metadata in a file.</li>
+<li>Attempt to improve the listing on Ethereum between errors.</li>
 </ul>
 
 <h3>Version 1.9.4</h3>
