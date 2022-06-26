@@ -2,6 +2,11 @@
 
 <hr />
 
+<h3>Version 1.9.5</h3>
+<ul>
+<li>Added an exception to not stop the bot when it fails to save the metadata in a file.</li>
+</ul>
+
 <h3>Version 1.9.4</h3>
 <ul>
 <li>Added a function that checks if the NFT is already listed or not for the <code>Sale Only</code>.</li>
