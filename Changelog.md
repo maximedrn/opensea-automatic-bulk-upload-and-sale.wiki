@@ -2,6 +2,12 @@
 
 <hr />
 
+<h3>Version 1.9.6</h3>
+<ul>
+<li>Listing now works perfectly on Ethereum. The only case of failure is the <code>Failed to fetch</code> error that sometimes appears.
+<br />In this case, it will retry until the item is listed.</li>
+</ul>
+
 <h3>Version 1.9.5</h3>
 <ul>
 <li>Added an exception to not stop the bot when it fails to save the metadata in a file.</li>
