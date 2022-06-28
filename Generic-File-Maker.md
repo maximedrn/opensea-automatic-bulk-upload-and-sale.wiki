@@ -51,7 +51,7 @@ Using the <strong>Generic File Maker</strong>, you can <strong>complete your JSO
 
 <h2>How to complete the generic file?</h2>
 
-<p><i>If the <code>generic/</code> folder does not contain a <code>generic.json</code> file after acquiring this tool, you can download it <a href="https://www.mediafire.com/file/ov16pfgs4g8wh4t/generic-file-blank.json/file">here</a> (MediaFire) or <a href="https://mega.nz/file/BPZQRbKa#Q2H-HDvfSB3xkOEXVCDZxambpaUIu4gGpt45iEp8FKE">here</a> (MEGA).</i></p>
+<p><i>If the <code>generic/</code> folder does not contain a <code>generic-file-blank.json</code> file after acquiring this tool, you can download it <a href="https://www.mediafire.com/file/ov16pfgs4g8wh4t/generic-file-blank.json/file">here</a> (MediaFire) or <a href="https://mega.nz/file/BPZQRbKa#Q2H-HDvfSB3xkOEXVCDZxambpaUIu4gGpt45iEp8FKE">here</a> (MEGA).</i></p>
 
 <h3>Details part</h3>
 In the details part of the generic file, you have to complete with the value you want to put in your metadata file.<br />
