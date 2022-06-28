@@ -64,7 +64,7 @@ However if you want to use specific things in this file, read this:
 </ul>
 
 
-<h3>What does the value <code>incrementation</code> mean?</h3>
+<h3>What does the <code>incrementation</code> value mean?</h3>
 You may have different file names, URLs or descriptions for each of your NFTs, so these details will be different for each NFT.
 
 <ul>
