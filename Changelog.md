@@ -2,6 +2,12 @@
 
 <hr />
 
+<h3>Version 1.9.7</h3>
+<ul>
+<li>Fixed an issue with the automatic saving of properties, levels and stats when an upload fails.</li>
+<li>Added a <code>try/except</code> in the <code>process()</code> function to avoid abrupt stops.</li>
+</ul>
+
 <h3>Version 1.9.6</h3>
 <ul>
 <li>Listing now works perfectly on Ethereum. The only case of failure is the <code>Failed to fetch</code> error that sometimes appears.
