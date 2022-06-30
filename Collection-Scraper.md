@@ -81,6 +81,12 @@ A <code>node_modules/</code> folder should be created.</li>
 
 <h2>Changelog</h2>
 
+<h3>Versions 1.6.0</h3>
+<ul>
+<li>Fixed a problem that caused no items to be scraped.</li>
+<li>It will no longer show the <code>list index out of range</code> when there are no missing items.</li>
+</ul>
+
 <h3>Versions 1.5.0 and 1.5.1</h3>
 <ul>
 <li>It now displays the number of items retrieved.</li>
