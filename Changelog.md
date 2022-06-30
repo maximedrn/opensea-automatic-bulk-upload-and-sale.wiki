@@ -2,6 +2,13 @@
 
 <hr />
 
+<h3>Version 1.9.8</h3>
+<ul>
+<li>Changed some functions called on upload or listing failure to put them in a <code>try/except</code> to avoid exceptions.
+<br /> <i>Feedback is needed.</i></li>
+<li>Remove the <code>try/except</code> in the <code>process()</code> function.</li>
+</ul>
+
 <h3>Version 1.9.7</h3>
 <ul>
 <li>Fixed an issue with the automatic saving of properties, levels and stats when an upload fails.</li>
