@@ -2,6 +2,14 @@
 
 <hr />
 
+<h3>Version 1.10.0</h3>
+<ul>
+<li>Fixed the bug about a lack of memory that made the bot stop after a certain number of uploads or listings.
+<br />The error was due to the bot being too fast, which prevented the memory from being emptied.
+<br />From now on, the bot waits between 2 and 5 seconds on a blank <code>data:,</code> page, so that the memory rests and decreases drastically.
+<br />Moreover, this may improve the listing on the Ethereum blockchain since it is limited.</li>
+</ul>
+
 <h3>Version 1.9.8</h3>
 <ul>
 <li>Changed some functions called on upload or listing failure to put them in a <code>try/except</code> to avoid exceptions.
