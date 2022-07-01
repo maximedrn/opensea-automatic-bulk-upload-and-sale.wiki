@@ -2,6 +2,12 @@
 
 <hr />
 
+<h3>Version 1.10.1</h3>
+<ul>
+<li>Fixed a problem with the webdriver path on MacOS and Linux when it was impossible to download it automatically.</li>
+<li>It is now possible to choose a starting value in your metadata file, this avoids using the <code>divide.py</code> file.</li>
+</ul>
+
 <h3>Version 1.10.0</h3>
 <ul>
 <li>Fixed the bug about a lack of memory that made the bot stop after a certain number of uploads or listings.
