@@ -91,6 +91,13 @@ Using the <strong>reCAPTCHA Bypasser</strong>, you can <strong>instantly solve r
 </tbody>
 </table>
 
+<h3>Demonstration video <i>look how fast it is!</i></h3>
+
+<div align="center">
+<a href="https://www.youtube.com/watch?v=oSqIqbuFnn0">
+<img alt="[TUTORIAL] CREATE & UPLOAD NFTs to OpenSea - Bypass reCAPTCHAs" src="https://user-images.githubusercontent.com/91475935/170870961-049139f7-3ec9-40a0-a0e9-daa4eaa38435.png" width="60%" />
+</a>
+</div>
 
 <h2>Installation of this tool</h2>
 
