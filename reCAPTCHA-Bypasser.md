@@ -63,7 +63,7 @@ Using the <strong>reCAPTCHA Bypasser</strong>, you can <strong>instantly solve r
 <tr>
 <td><strong>Price</strong></td>
 <td>From $2.99 to $4.99 per
-<br />month with <strong>unlimited calls</strong></td>
+<br />month <strong>(unlimited calls)</strong></td>
 <td>29.90$ per 10,000 NFTs</td>
 <td><strong>Free</strong></td>
 <td><strong>Free</strong></td>
