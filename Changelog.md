@@ -2,6 +2,11 @@
 
 <hr />
 
+<h3>Version 1.10.2</h3>
+<ul>
+<li>The input of the collection is now deleted before typing the name of the collection.</li>
+</ul>
+
 <h3>Version 1.10.1</h3>
 <ul>
 <li>Fixed a problem with the webdriver path on MacOS and Linux when it was impossible to download it automatically.</li>
