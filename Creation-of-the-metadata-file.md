@@ -66,9 +66,9 @@
 <td>Collection</td>
 <td>String</td>
 <td>&nbsp;</td>
-<td><code>"collection": "My NFTs",</code><br /><code>"collection": "my-nfts",</code><br /><code>"collection": "",</code></td>
-<td><code>My NFTs;;</code><br /><code>my-nfts;;</code></td>
-<td><code>My NFTs</code><br /><code>my-nfts</code></td>
+<td><code>"collection": "my-nfts",</code><br /><code>"collection": "",</code></td>
+<td><code>my-nfts;;</code></td>
+<td><code>my-nfts</code></td>
 </tr>
 <tr>
 <td>Properties</td>
@@ -231,9 +231,9 @@
 <td>Collection</td>
 <td>String</td>
 <td>&nbsp;</td>
-<td><code>"collection": "My NFTs",</code><br /><code>"collection": "my-nfts",</code><br /><code>"collection": "",</code></td>
-<td><code>My NFTs;;</code><br /><code>my-nfts;;</code></td>
-<td><code>My NFTs</code><br /><code>my-nfts</code></td>
+<td><code>"collection": "my-nfts",</code><br /><code>"collection": "",</code></td>
+<td><code>my-nfts;;</code></td>
+<td><code>my-nfts</code></td>
 </tr>
 <tr>
 <td>Properties</td>
