@@ -4,7 +4,7 @@
 
 <h3>Version 1.10.3</h3>
 <ul>
-<li>Removed the `collection()` function to search for a collection in the dropdown list. The collection can be accessed from the URL.</li>
+<li>Removed the <code>collection()</code> function to search for a collection in the dropdown list. The collection can be accessed from the URL.</li>
 </ul>
 
 <h3>Version 1.10.2</h3>
