@@ -1,7 +1,7 @@
 <h2>Introduction</h2>
 
 <p>By following these tables, you will learn how to create your metadata file with the correct structure.
-<br />In addition to the tables, example files are available <a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/tree/master/data/examples">here</a>, and you watch this <a href="https://www.youtube.com/watch?v=67eRggoadOQ## ">video</a> on YouTube.
+<br />In addition to the tables, example files are available <a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/tree/master/data/examples">here</a>, and you watch this <a href="https://www.youtube.com/watch?v=DdqGEz0BCQ8">video</a> on YouTube.
 <br /><strong>Depending on the number of items in your collection, this may take more or less time.</strong></p>
 
 <p>That is why I provide you two <strong>tools that will help you convert and/or create your metadata file</strong> from scratch or from the HashLips Art Engine.
