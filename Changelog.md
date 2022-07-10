@@ -2,6 +2,11 @@
 
 <hr />
 
+<h3>Version 1.10.3</h3>
+<ul>
+<li>Removed the `collection()` function to search for a collection in the dropdown list. The collection can be accessed from the URL.</li>
+</ul>
+
 <h3>Version 1.10.2</h3>
 <ul>
 <li>The input of the collection is now deleted before typing the name of the collection.</li>
