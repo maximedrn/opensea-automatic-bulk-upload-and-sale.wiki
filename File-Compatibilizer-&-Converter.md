@@ -96,7 +96,7 @@ Using the <strong>File Compatibilizer and Converter</strong>, you can <strong>co
 
 <h2>Changelog</h2>
 
-<h3>Version 1.3.0</h3>
+<h3>Version 1.4.0</h3>
 <ul>
 <li>Major fixes about the folder path for MacOS users.</li>
 <li>Minor fix about the <code>file_path</code> value. It now skips it when it doesn't present in the metadata files.</li>
