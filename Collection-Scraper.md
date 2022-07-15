@@ -81,6 +81,13 @@ A <code>node_modules/</code> folder should be created.</li>
 
 <h2>Changelog</h2>
 
+<h3>Versions 1.7.0</h3>
+<ul>
+<li>You can now import a file generated from the <code>node index.js</code> command.</li>
+<li>I fix the random crash error by adding a <code>try/catch</code> handle.</li>
+<li>It now displays the error when it fails at the beginning of the scraping.</li>
+</ul>
+
 <h3>Versions 1.6.0</h3>
 <ul>
 <li>Fixed a problem that caused no items to be scraped.</li>
