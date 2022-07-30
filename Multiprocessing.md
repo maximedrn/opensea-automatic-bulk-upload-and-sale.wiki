@@ -54,7 +54,7 @@
 
 <li>Select the number of processes.</li>
 
-<li>When two command prompts are open, you can close the <code>multiprocessing.py</code> tab.</li>
+<li>When two command prompts are open, you can close the <code>multiprocess.py</code> tab.</li>
 
 <li>Now the bot runs multiple instances and upload/list or both your NFTs.</li>
 
