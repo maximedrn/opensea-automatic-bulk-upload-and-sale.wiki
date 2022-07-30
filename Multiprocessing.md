@@ -70,7 +70,8 @@
 
 <h3>Version 1.3.0</h3>
 <ul>
-<li>Added a complete support for MacOS and Linux.</li>
+<li>Added a complete support for <strike>MacOS and</strike> Linux.
+<br /><i>Improvement needed on MacOS</i></li>
 </ul>
 
 <h3>Versions 1.2.0 and 1.2.1</h3>
