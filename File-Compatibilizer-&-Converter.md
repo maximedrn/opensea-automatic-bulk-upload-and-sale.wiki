@@ -70,6 +70,7 @@ Using the <strong>File Compatibilizer and Converter</strong>, you can <strong>co
 <li>Then, in the same command prompt, <strong>type one of these commands</strong> <i>(may require the <code>sudo</code> command on macOS and Linux)</i>:<br /><br />
 <pre><code>python converter.py</code></pre>
 <pre><code>python3 converter.py</code></pre>
+<pre><code>py converter.py</code></pre>
 </li>
 
 <li>Press <code>Enter</code> and type your licence key (<code>XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX</code>).</li>
