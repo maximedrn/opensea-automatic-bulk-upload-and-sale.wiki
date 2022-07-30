@@ -85,6 +85,7 @@ Now, Python and the bot are installed and configured. All you have to do is <a h
 <pre><code>pip3 install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio===0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html</code></pre>
 <pre><code>python -m pip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio===0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html</code></pre>
 <pre><code>python3 -m pip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio===0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html</code></pre>
+<pre><code>py -m pip install torch==1.11.0+cu113 torchvision==0.12.0+cu113 torchaudio===0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html</code></pre>
 <p>Or select one of the commands <a href="https://pytorch.org/get-started/locally/">here</a> depending on your computer.  
 <br /><i><a href="https://pytorch.org/get-started/previous-versions/">Previous versions of PyTorch</a> with older CUDA version.</i></p>
 
