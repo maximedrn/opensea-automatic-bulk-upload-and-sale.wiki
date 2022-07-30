@@ -46,6 +46,7 @@
 <li>Then, in the same command prompt, <strong>type one of these commands</strong> <i>(may require the <code>sudo</code> command on macOS and Linux)</i>:<br /><br />
 <pre><code>python multiprocess.py</code></pre>
 <pre><code>python3 multiprocess.py</code></pre>
+<pre><code>py multiprocess.py</code></pre>
 </li>
 
 <li>Press <code>Enter</code> and type your licence key (<code>XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX</code>).</li>
@@ -71,7 +72,7 @@
 <h3>Version 1.3.0</h3>
 <ul>
 <li>Added a complete support for <strike>MacOS and</strike> Linux.
-<br /><i>Improvement needed on MacOS</i></li>
+<br /><i>Improvement needed on MacOS.</i></li>
 </ul>
 
 <h3>Versions 1.2.0 and 1.2.1</h3>
