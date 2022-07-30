@@ -66,6 +66,7 @@ A <code>node_modules/</code> folder should be created.</li>
 <li>Then, in the same command prompt, <strong>type one of these commands</strong> <i>(may require the <code>sudo</code> command on macOS and Linux)</i>:<br /><br />
 <pre><code>python scraper.py</code></pre>
 <pre><code>python3 scraper.py</code></pre>
+<pre><code>py scraper.py</code></pre>
 </li>
 
 <li>Press <code>Enter</code> and type your licence key (<code>XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX</code>).</li>
