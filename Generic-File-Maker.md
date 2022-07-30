@@ -102,6 +102,7 @@ This is the way <code>"increment": "number",</code> will work.
 <li>Then, in the same command prompt, <strong>type one of these commands</strong> <i>(may require the <code>sudo</code> command on macOS and Linux)</i>:<br /><br />
 <pre><code>python generic.py</code></pre>
 <pre><code>python3 generic.py</code></pre>
+<pre><code>py generic.py</code></pre>
 </li>
 
 <li>Press <code>Enter</code> and type your licence key (<code>XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX</code>).</li>
