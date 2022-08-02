@@ -2,6 +2,11 @@
 
 <hr />
 
+<h3>Version 1.10.4</h3>
+<ul>
+<li>Added support for transferring the reCAPTCHA Bypasser class instance from the Multiprocessing tool.</li>
+</ul>
+
 <h3>Version 1.10.3</h3>
 <ul>
 <li>Removed the <code>collection()</code> function to search for a collection in the dropdown list. The collection can be accessed from the URL.</li>
