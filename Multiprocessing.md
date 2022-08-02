@@ -66,7 +66,10 @@
 
 <h3>Version 1.5.0</h3>
 <ul>
-<li>Added a complete support for MacOS. It now asks for the administrator password to run the command.</li>
+<li>Added a complete support for MacOS and Linux. It now asks for the administrator password to run the command.</li>
+<li>Fixed some problems with paths in Windows.</li>
+<li>It now uses the absolute path of the running Python.</li>
+<li>The progress of the division of the metadata file is now displayed.</li>
 </ul>
 
 <h3>Version 1.4.0</h3>
@@ -76,8 +79,8 @@
 
 <h3>Version 1.3.0</h3>
 <ul>
-<li>Added a complete support for <strike>MacOS and</strike> Linux.
-<br /><i>Improvement needed on MacOS.</i></li>
+<li>Added a complete support for <strike>MacOS and Linux.</strike>
+<br /><i>Improvement needed on MacOS and Linux.</i></li>
 </ul>
 
 <h3>Versions 1.2.0 and 1.2.1</h3>
