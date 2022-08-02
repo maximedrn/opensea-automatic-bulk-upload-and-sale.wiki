@@ -64,6 +64,11 @@
 
 <h2>Changelog</h2>
 
+<h3>Version 1.5.0</h3>
+<ul>
+<li>Added a complete support for MacOS. It now asks for the administrator password to run the command.</li>
+</ul>
+
 <h3>Version 1.4.0</h3>
 <ul>
 <li>Added a support for the starting value.</li>
