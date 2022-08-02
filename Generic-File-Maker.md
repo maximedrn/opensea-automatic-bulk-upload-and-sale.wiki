@@ -126,10 +126,11 @@ This is the way <code>"increment": "number",</code> will work.
 
 <h2>Changelog</h2>
 
-<h3>Versions 1.3.0 to 1.3.2</h3>
+<h3>Versions 1.3.0 to 1.3.3</h3>
 <ul>
 <li>Fixed recursion error when <code>Sale</code> option is selected.</li>
 <li>Fixed <code>specific_buyer</code> value always set to <code>[true, ""]</code>.</li>
+<li>You can now select <code>0</code> as the first value for your metadata file.</li>
 </ul>
 
 <h3>Versions 1.2.0 to 1.2.2</h3>
