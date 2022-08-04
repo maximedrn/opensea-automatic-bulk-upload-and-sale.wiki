@@ -2,6 +2,11 @@
 
 <hr />
 
+<h3>Version 1.10.5</h3>
+<ul>
+<li>Increased the speed of the bot by easing the memory only once in 10 times.</li>
+</ul>
+
 <h3>Version 1.10.4</h3>
 <ul>
 <li>Added support for transferring the reCAPTCHA Bypasser class instance from the Multiprocessing tool.</li>
