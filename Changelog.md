@@ -2,6 +2,11 @@
 
 <hr />
 
+<h3>Version 1.10.6</h3>
+<ul>
+<li>Fixed an issue with supply when uploading in a collection.</li>
+</ul> 
+
 <h3>Version 1.10.5</h3>
 <ul>
 <li>Increased the speed of the bot by easing the memory only once in 10 times.</li>
