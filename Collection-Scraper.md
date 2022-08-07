@@ -73,7 +73,7 @@ A <code>node_modules/</code> folder should be created.</li>
 
 <li>Enter the number of items your collection should contain.</li>
 
-<li>Enter the name of your collection, based on the collection URL: <code>https://opensea.io/collection/crypto-parrot-nfts</code> will be <code>crypto-parrot-nfts</code>.
+<li>Enter the URL of your collection. <i>Example: <code>https://opensea.io/collection/crypto-parrot-nfts</code></i>.</li>
 <li>JSON, CSV and XLSX files will be generated and stored in the <code>data/</code> folder of the repository.</li>
 <li><strong>If you get this error <code>Expecting value: line 1 column 1 (char 0)</code>, see this <a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/305#issuecomment-1139566759">comment</a> for this issue which may help you.</strong></li>
 
