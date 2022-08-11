@@ -99,7 +99,7 @@ Using the <strong>File Compatibilizer and Converter</strong>, you can <strong>co
 
 <h3>Version 1.5.0</h3>
 <ul>
-<li>You can now convert the `_metadata.json` file from the HashLips Art Engine.</li>
+<li>You can now convert the <code>_metadata.json</code> file from the HashLips Art Engine.</li>
 </ul>
 
 <h3>Version 1.4.0</h3>
