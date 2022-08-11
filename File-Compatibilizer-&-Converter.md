@@ -97,6 +97,11 @@ Using the <strong>File Compatibilizer and Converter</strong>, you can <strong>co
 
 <h2>Changelog</h2>
 
+<h3>Version 1.5.0</h3>
+<ul>
+<li>You can now convert the `_metadata.json` file from the HashLips Art Engine.</li>
+</ul>
+
 <h3>Version 1.4.0</h3>
 <ul>
 <li>Major fixes about the folder path for MacOS users.</li>
