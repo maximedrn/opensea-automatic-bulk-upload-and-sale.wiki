@@ -90,11 +90,11 @@ Now, Python and the bot are installed and configured. All you have to do is <a h
 <br /><i><a href="https://pytorch.org/get-started/previous-versions/">Previous versions of PyTorch</a> with older CUDA version.</i></p>
 
 <li>Install the required modules for the reCAPTCHA solver typing one of these commands (may require the <code>sudo</code> command on Linux, or administrator privileges for Windows):<br /><br />
-<pre><code>pip install -r requirements_recaptcha.txt</code></pre>
-<pre><code>pip3 install -r requirements_recaptcha.txt</code></pre>
-<pre><code>python -m pip install -r requirements_recaptcha.txt</code></pre>
-<pre><code>python3 -m pip install -r requirements_recaptcha.txt</code></pre>
-<pre><code>py -m pip install -r requirements_recaptcha.txt</code></pre>
+<pre><code>pip install -r requirements_yolov5x6.txt</code></pre>
+<pre><code>pip3 install -r requirements_yolov5x6.txt</code></pre>
+<pre><code>python -m pip install -r requirements_yolov5x6.txt</code></pre>
+<pre><code>python3 -m pip install -r requirements_yolov5x6.txt</code></pre>
+<pre><code>py -m pip install -r requirements_yolov5x6.txt</code></pre>
 
 
 <br />
