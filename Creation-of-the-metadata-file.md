@@ -153,7 +153,7 @@
 <tr>
 <td>Duration ("DD-MM-YYYY HH:MM")</td>
 <td>List[String, String]<br />List[String]<br />String</td>
-<td><code>["from_date", "to_date"]<br />["days/weeks/months"]<br />"days/weeks/months"</td>
+<td><code>["from_date", "to_date"]</code><br /><code>["days/weeks/months"]</code><br /><code>"days/weeks/months"</code></td>
 <td><code>"duration": ["01-01-2022 14:00", "01-04-2022 15:00"],</code><br /><code>"duration": ["1 week"],</code><br /><code>"duration": "1 week",</code><br /><code>"duration": "",</code></td>
 <td><code>["01-01-2022 14:00", "01-04-2022 15:00"];;</code><br /><code>["1 week"];;</code><br /><code>1 week;;</code></td>
 <td><code>["01-01-2022 14:00", "01-04-2022 15:00"]</code><br /><code>["1 week"]</code><br /><code>1 week</code></td>
@@ -363,7 +363,7 @@
 <tr>
 <td>Duration ("DD-MM-YYYY HH:MM")</td>
 <td>List[String, String]<br />List[String]<br />String</td>
-<td><code>["from_date", "to_date"]<br />["days/weeks/months"]<br />"days/weeks/months"</td>
+<td><code>["from_date", "to_date"]</code><br /><code>["days/weeks/months"]</code><br /><code>"days/weeks/months"</code></td>
 <td><code>"duration": ["01-01-2022 14:00", "01-04-2022 15:00"],</code><br /><code>"duration": ["1 week"],</code><br /><code>"duration": "1 week",</code><br /><code>"duration": "",</code></td>
 <td><code>["01-01-2022 14:00", "01-04-2022 15:00"];;</code><br /><code>["1 week"];;</code><br /><code>1 week;;</code></td>
 <td><code>["01-01-2022 14:00", "01-04-2022 15:00"]</code><br /><code>["1 week"]</code><br /><code>1 week</code></td>
