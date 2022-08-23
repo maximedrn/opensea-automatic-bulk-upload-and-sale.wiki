@@ -2,6 +2,12 @@
 
 <hr />
 
+<h3>Version 1.10.7</h3>
+<ul>
+<li>It now automatically changes the working directory to avoid problems.</li>
+<li>When you browse a data file, the File Explorer window is now in the foreground.</li>
+</ul> 
+
 <h3>Version 1.10.6</h3>
 <ul>
 <li>Fixed an issue with supply when uploading in a collection.</li>
