@@ -2,6 +2,12 @@
 
 <hr />
 
+<h3>Version 1.10.8</h3>
+<ul>
+<li>Fixed an issue in the console when using the custom Google Chrome profile.</li>
+<li>Added a setting to disable the GPU on Google Chrome (problems occurred with the virtual machine when it was enabled)..</li>
+</ul> 
+
 <h3>Version 1.10.7</h3>
 <ul>
 <li>It now automatically changes the working directory to avoid problems.</li>
