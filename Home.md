@@ -159,4 +159,4 @@
 
 <h3>How to use a custom Google Chrome profile?</h3>
 
-<p>First of all, you need the path to <code>User Data/</code> folder which can be found <a href="https://chromium.googlesource.com/chromium/src/+/master/docs/user_data_dir.md#Default-Location">here</a> depending on your operating system, and the Profile name (default is <code>Default</code>).</strong> Then, make sure <strong>the browser and all its tabs are closed</strong>.</p>
+<p>First of all, you need the path to <code>User Data/</code> folder which can be found <a href="https://chromium.googlesource.com/chromium/src/+/master/docs/user_data_dir.md#Default-Location">here</a> depending on your operating system, and the Profile name (default is <code>Default</code>).</strong> Then, make sure <strong>the browser and all its tabs are closed, and you are disconnected from OpenSea.</strong>.</p>
