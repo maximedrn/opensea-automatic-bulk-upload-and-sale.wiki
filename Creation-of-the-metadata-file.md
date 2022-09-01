@@ -146,9 +146,9 @@
 <td>Method (only for "Timed Auction")</td>
 <td>List[String, Float]</td>
 <td><code>["method", price]</code><br /><code>["method, ""]</code></td>
-<td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 0.05],</code><br /><code>"method": ["Sell to highest bidder", ""],</code><br /><code>"method": "",</code></td>
-<td><code>["Sell with declining price", 0.002];;</code><br /><code>["Sell to highest bidder", 0.05];;</code><br /><code>["Sell to highest bidder", ""];;</code></td>
-<td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 0.05]</code><br /><code>["Sell to highest bidder", ""]</code></td>
+<td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 1.05],</code><br /><code>"method": ["Sell to highest bidder", 0],</code><br /><code>"method": "",</code></td>
+<td><code>["Sell with declining price", 0.002];;</code><br /><code>["Sell to highest bidder", 1.05];;</code><br /><code>["Sell to highest bidder", 0];;</code></td>
+<td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 1.05]</code><br /><code>["Sell to highest bidder", 0]</code></td>
 </tr>
 <tr>
 <td>Duration ("DD-MM-YYYY HH:MM")</td>
@@ -356,9 +356,9 @@
 <td>Method (only for "Timed Auction")</td>
 <td>List[String, Float]</td>
 <td><code>["method", price]</code><br /><code>["method, ""]</code></td>
-<td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 0.05],</code><br /><code>"method": ["Sell to highest bidder", ""],</code><br /><code>"method": "",</code></td>
-<td><code>["Sell with declining price", 0.002];;</code><br /><code>["Sell to highest bidder", 0.05];;</code><br /><code>["Sell to highest bidder", ""];;</code></td>
-<td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 0.05]</code><br /><code>["Sell to highest bidder", ""]</code></td>
+<td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 1.05],</code><br /><code>"method": ["Sell to highest bidder", 0],</code><br /><code>"method": "",</code></td>
+<td><code>["Sell with declining price", 0.002];;</code><br /><code>["Sell to highest bidder", 1.05];;</code><br /><code>["Sell to highest bidder", 0];;</code></td>
+<td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 1.05]</code><br /><code>["Sell to highest bidder", 0]</code></td>
 </tr>
 <tr>
 <td>Duration ("DD-MM-YYYY HH:MM")</td>
@@ -430,26 +430,26 @@
 </tr>
 <tr>
 <td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 1 week, 1 month)</td>
+<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 1 week, 1 month, 3 months, 6 months)</td>
 <td>Reserve for a <strong>specific buyer</strong></td>
 <td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 1 week)</td>
+<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 7 days)</td>
 <td><i>(Optional)</i> <strong>Reserved Price</strong> (WETH) greater than 1 WETH and greater than the <strong>Starting Price</strong>.</td>
 <td>Reserve for a <strong>specific buyer</strong></td>
 <td><strong>Starting Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date or 1 day, 3 days, 1 week)</td>
+<td><strong>Duration</strong> (from a date to an other date or 1 day, 3 days, 7 days)</td>
 <td><strong>Ending Price</strong> (ETH) less than the <strong>Starting Price</strong>.</td>
 <td>Reserve for a <strong>specific buyer</strong></td>
 <td><strong>Quantity</strong></td>
 <td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 1 week, 1 month)</td>
+<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 1 week, 1 month, 3 months, 6 months)</td>
 <td>Reserve for a <strong>specific buyer</strong></td>
 <td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 1 week, 1 month)</td>
+<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 1 week, 1 month, 3 months, 6 months)</td>
 <td>Reserve for a <strong>specific buyer</strong></td>
 <td><strong>Quantity</strong></td>
 <td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 1 week, 1 month)</td>
+<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 1 week, 1 month, 3 months, 6 months)</td>
 <td>Reserve for a <strong>specific buyer</strong></td>
 </tr>
 </tbody>
