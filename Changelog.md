@@ -2,6 +2,12 @@
 
 <hr />
 
+<h3>Version 1.10.9</h3>
+<ul>
+<li>Added a conversion from <code>1 week</code> to <code>7 days</code>.</li>
+<li>Correction of an error when the reserve price is equal to 0 (default value when there is no reserve price).</li>
+</ul> 
+
 <h3>Version 1.10.8</h3>
 <ul>
 <li>Fixed an issue in the console when using the custom Google Chrome profile.</li>
