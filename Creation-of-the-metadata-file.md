@@ -146,9 +146,9 @@
 <td>Method (only for "Timed Auction")</td>
 <td>List[String, Float]</td>
 <td><code>["method", price]</code><br /><code>["method, ""]</code></td>
-<td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 1.05],</code><br /><code>"method": ["Sell to highest bidder", 0],</code><br /><code>"method": "",</code></td>
-<td><code>["Sell with declining price", 0.002];;</code><br /><code>["Sell to highest bidder", 1.05];;</code><br /><code>["Sell to highest bidder", 0];;</code></td>
-<td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 1.05]</code><br /><code>["Sell to highest bidder", 0]</code></td>
+<td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 1.05],</code><br /><code>"method": ["Sell to highest bidder", ""],</code><br /><code>"method": "",</code></td>
+<td><code>["Sell with declining price", 0.002];;</code><br /><code>["Sell to highest bidder", 1.05];;</code><br /><code>["Sell to highest bidder", ""];;</code></td>
+<td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 1.05]</code><br /><code>["Sell to highest bidder", ""]</code></td>
 </tr>
 <tr>
 <td>Duration ("DD-MM-YYYY HH:MM")</td>
@@ -356,9 +356,9 @@
 <td>Method (only for "Timed Auction")</td>
 <td>List[String, Float]</td>
 <td><code>["method", price]</code><br /><code>["method, ""]</code></td>
-<td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 1.05],</code><br /><code>"method": ["Sell to highest bidder", 0],</code><br /><code>"method": "",</code></td>
-<td><code>["Sell with declining price", 0.002];;</code><br /><code>["Sell to highest bidder", 1.05];;</code><br /><code>["Sell to highest bidder", 0];;</code></td>
-<td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 1.05]</code><br /><code>["Sell to highest bidder", 0]</code></td>
+<td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 1.05],</code><br /><code>"method": ["Sell to highest bidder", ""],</code><br /><code>"method": "",</code></td>
+<td><code>["Sell with declining price", 0.002];;</code><br /><code>["Sell to highest bidder", 1.05];;</code><br /><code>["Sell to highest bidder", ""];;</code></td>
+<td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 1.05]</code><br /><code>["Sell to highest bidder", ""]</code></td>
 </tr>
 <tr>
 <td>Duration ("DD-MM-YYYY HH:MM")</td>
