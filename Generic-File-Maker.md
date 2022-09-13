@@ -2,7 +2,7 @@
 <p align="center">
 
 <a href="https://maximedrn.gumroad.com/l/opensea-generic-file">
-<img src="https://i.ibb.co/b3xRwGZ/generic-file-maker.png" alt="Generic File Maker">
+<img src="https://i.ibb.co/c3TRqdm/Wiki-Generic-File-Maker.png" alt="Generic File Maker" border="0">
 </a>
 <br /><br /><strong>This tool can be <a href="https://maximedrn.gumroad.com/l/opensea-generic-file">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
 <br /><i>If you cannot purchase on Gumroad or if you want to pay using crypto-currencies,
