@@ -2,7 +2,7 @@
 <p align="center">
 
 <a href="https://maximedrn.gumroad.com/l/opensea-deletion">
-<img src="https://i.ibb.co/N3qFZkx/deletion.png" alt="Deletion">
+<img src="https://i.ibb.co/mcRW38z/Wiki-Deletion.png" alt="Deletion" border="0">
 </a>
 <br /><br /><strong>This tool can be <a href="https://maximedrn.gumroad.com/l/opensea-deletion">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
 <br /><i>If you cannot purchase on Gumroad or if you want to pay using crypto-currencies,
