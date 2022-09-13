@@ -2,7 +2,7 @@
 <p align="center">
 
 <a href="https://maximedrn.gumroad.com/l/opensea-file-compatibilizer">
-<img src="https://i.ibb.co/xHnWhb7/file-compatibilizer-and-converter.png" alt="File Compatibilizer & Converter">
+<img src="https://i.ibb.co/FKdMyRV/Wiki-File-Compatibilizer-Converter.png" alt="File Compatibilizer & Converter" border="0">
 </a>
 <br /><br /><strong>This tool can be <a href="https://maximedrn.gumroad.com/l/opensea-file-compatibilizer">purchased on Gumroad</a> by using PayPal or a credit card.</strong>
 <br /><i>If you cannot purchase on Gumroad or if you want to pay using crypto-currencies,
