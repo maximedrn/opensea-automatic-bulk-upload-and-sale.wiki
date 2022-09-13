@@ -2,7 +2,7 @@
 <p align="center">
 
 <a href="https://maximedrn.gumroad.com/l/opensea-no-recaptcha">
-<img src="https://i.ibb.co/wykhzMX/recaptcha-bypasser.png" alt="reCAPTCHA Bypasser">
+<img src="https://i.ibb.co/fYZnPdC/Wiki-re-CAPTCHA-Bypasser.png" alt="reCAPTCHA Bypasser" border="0">
 </a>
 </p>
 
