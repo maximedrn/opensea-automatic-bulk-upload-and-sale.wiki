@@ -2,6 +2,14 @@
 
 <hr />
 
+<h3>Version 1.11.0</h3>
+<ul>
+<li>Modification of the system which reduces memory usage.</li>
+<li>Added new checkers for the collection URL to avoid errors when its value is slightly incorrect.</li>
+<li>Images are now disabled in processes to improve speed.</li>
+</ul> 
+
+
 <h3>Version 1.10.9</h3>
 <ul>
 <li>Added a conversion from <code>1 week</code> to <code>7 days</code>.</li>
