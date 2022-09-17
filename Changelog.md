@@ -10,7 +10,7 @@
 </ul> 
 
 
-<h3>Version 1.10.9</h3>
+<strong>Version 1.10.9</strong>
 <ul>
 <li>Added a conversion from <code>1 week</code> to <code>7 days</code>.</li>
 <li>Correction of an error when the reserve price is equal to <code>''</code> (default value when there is no reserve price).</li>
