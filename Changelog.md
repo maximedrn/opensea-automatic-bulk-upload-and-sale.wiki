@@ -2,7 +2,21 @@
 
 <hr />
 
-<h3>Version 1.11.0</h3>
+<h3>Version 1.12.0</h3>
+<ul>
+<li>It now restarts every 12 hours to handle the contract signature.</li>
+<li>Improved system to switch between Polygon and Ethereum, and vice versa.</li>
+<li>Fixed a problem when selecting the blockchain.</li>
+<li>The wallet selection option has been removed, it is possible to re-enable it manually
+<br />Coinbase Wallet is not and will not be maintained anymore.</li>
+<li>Added timed auctions for the Polygon blockchain. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/371">#371</a></strong></li>
+<li>Added the selection of tokens when putting them on sale. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/371">#371</a></strong></li>
+<li>Changed the structure of the metadata files to support the token change, the old format is still compatible.</li>
+<li>The verification of an already listed NFT must be uncommented manually, it is no longer added by default.</li>
+<li>Correction of the infinite loop in case of <code>404 page error</code>. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/372">#372</a></strong></li>
+</ul> 
+
+<strong>Version 1.11.0</strong>
 <ul>
 <li>Modification of the system which reduces memory usage.</li>
 <li>Added new checkers for the collection URL to avoid errors when its value is slightly incorrect.</li>
