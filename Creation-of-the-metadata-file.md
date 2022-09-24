@@ -136,7 +136,7 @@
 </tr>
 <tr>
 <td><strong>Price *</strong></td>
-<td>Float or Integer</td>
+<td>List[Float or Integer, String]</td>
 <td>&nbsp;</td>
 <td><code>"price": [5, "ETH"],</code><br /><code>"price": [0.25, "MATIC"],</td>
 <td><code>[5, "ETH"];;</code><br /><code>[0.25, "MATIC"];;</code></td>
@@ -346,7 +346,7 @@
 </tr>
 <tr>
 <td><strong>Price *</strong></td>
-<td>Float or Integer</td>
+<td>List[Float or Integer, String]</td>
 <td>&nbsp;</td>
 <td><code>"price": [5, "ETH"],</code><br /><code>"price": [0.25, "MATIC"],</td>
 <td><code>[5, "ETH"];;</code><br /><code>[0.25, "MATIC"];;</code></td>
