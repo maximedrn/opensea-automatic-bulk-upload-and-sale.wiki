@@ -138,9 +138,9 @@
 <td><strong>Price *</strong></td>
 <td>Float or Integer</td>
 <td>&nbsp;</td>
-<td><code>"price": 5,</code><br /><code>"price": 0.25,</td>
-<td><code>5;;</code><br /><code>0.25;;</code></td>
-<td><code>5</code><br /><code>0.25</code></td>
+<td><code>"price": [5, "ETH"],</code><br /><code>"price": [0.25, "MATIC"],</td>
+<td><code>[5, "ETH"];;</code><br /><code>[0.25, "MATIC"];;</code></td>
+<td><code>[5, "ETH"]</code><br /><code>[0.25, "MATIC"]</code></td>
 </tr>
 <tr>
 <td>Method (only for "Timed Auction")</td>
@@ -348,9 +348,9 @@
 <td><strong>Price *</strong></td>
 <td>Float or Integer</td>
 <td>&nbsp;</td>
-<td><code>"price": 5,</code><br /><code>"price": 0.25,</td>
-<td><code>5;;</code><br /><code>0.25;;</code></td>
-<td><code>5</code><br /><code>0.25</code></td>
+<td><code>"price": [5, "ETH"],</code><br /><code>"price": [0.25, "MATIC"],</td>
+<td><code>[5, "ETH"];;</code><br /><code>[0.25, "MATIC"];;</code></td>
+<td><code>[5, "ETH"]</code><br /><code>[0.25, "MATIC"]</code></td>
 </tr>
 <tr>
 <td>Method (only for "Timed Auction")</td>
