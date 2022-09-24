@@ -12,7 +12,6 @@
 <li>Added timed auctions for the Polygon blockchain. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/371">#371</a></strong></li>
 <li>Added the selection of tokens when putting them on sale. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/371">#371</a></strong></li>
 <li>Changed the structure of the metadata files to support the token change, the old format is still compatible.</li>
-<li>The verification of an already listed NFT must be uncommented manually, it is no longer added by default.</li>
 <li>Correction of the infinite loop in case of <code>404 page error</code>. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/372">#372</a></strong></li>
 </ul> 
 
