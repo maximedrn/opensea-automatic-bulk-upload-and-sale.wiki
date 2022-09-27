@@ -2,7 +2,12 @@
 
 <hr />
 
-<h3>Version 1.12.0</h3>
+<h3>Version 1.12.1</h3>
+<ul>
+<li>Fixed an error with the button to create an NFT that was inaccessible.</li>
+</ul> 
+
+<strong>Version 1.12.0</strong>
 <ul>
 <li>It now restarts every 12 hours to handle the contract signature.</li>
 <li>Improved system to switch between Polygon and Ethereum, and vice versa.</li>
