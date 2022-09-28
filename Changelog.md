@@ -2,7 +2,12 @@
 
 <hr />
 
-<h3>Version 1.12.1</h3>
+<h3>Version 1.12.2</h3>
+<ul>
+<li>Fixed an issue with an incorrect text color selector for the floor price.</li>
+</ul> 
+
+<strong>Version 1.12.1</strong>
 <ul>
 <li>Fixed an error with the button to create an NFT that was inaccessible.</li>
 </ul> 
