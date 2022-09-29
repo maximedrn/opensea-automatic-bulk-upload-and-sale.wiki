@@ -31,7 +31,7 @@
 <td>XLSX examples</td>
 </tr>
 <tr>
-<td><strong>File Path * </strong>(The preview is only for files that are not images)</td>
+<td><strong>File Path *</td>
 <td>String or List</td>
 <td>&nbsp;</td>
 <td><code>"file_path": "C:/Users/Admin/Desktop/NFT/nft_0001.png",</code><br /><code>"file_path": ["C:/Users/Admin/Desktop/NFT/nft_0001.mp4", "C:/Users/Admin/Desktop/NFT/nft_0001-preview.png"],</code></td>
@@ -127,7 +127,7 @@
 <td><code>Polygon</code></td>
 </tr>
 <tr>
-<td>Sale Type (only for Ethereum Blockchain and 1 supply)</td>
+<td>Sale Type</td>
 <td>String</td>
 <td>&nbsp;</td>
 <td><code>"sale_type": "Timed Auction",</code><br /><code>"sale_type": "",</code></td>
@@ -143,7 +143,7 @@
 <td><code>[5, "ETH"]</code><br /><code>[0.25, "MATIC"]</code></td>
 </tr>
 <tr>
-<td>Method (only for "Timed Auction")</td>
+<td>Method</td>
 <td>List[String, Float]</td>
 <td><code>["method", price]</code><br /><code>["method, ""]</code></td>
 <td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 1.05],</code><br /><code>"method": ["Sell to highest bidder", ""],</code><br /><code>"method": "",</code></td>
@@ -151,7 +151,7 @@
 <td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 1.05]</code><br /><code>["Sell to highest bidder", ""]</code></td>
 </tr>
 <tr>
-<td>Duration ("DD-MM-YYYY HH:MM")</td>
+<td>Duration</td>
 <td>List[String, String]<br />List[String]<br />String</td>
 <td><code>["from_date", "to_date"]</code><br /><code>["days/weeks/months"]</code><br /><code>"days/weeks/months"</code></td>
 <td><code>"duration": ["01-01-2022 14:00", "01-04-2022 15:00"],</code><br /><code>"duration": ["1 week"],</code><br /><code>"duration": "1 week",</code><br /><code>"duration": "",</code></td>
@@ -167,7 +167,7 @@
 <td><code>[True, "0xDD135d5be0a23f6daAAE7D2d0580828c9e09402E"]</code><br /><code>[False]</code><br /><code>False</code></td>
 </tr>
 <tr>
-<td><strong>Quantity * (only for 1+ supplies)</strong></td>
+<td><strong>Quantity *</strong></td>
 <td>Integer</td>
 <td>&nbsp;</td>
 <td><code>"quantity": 4</code><br /><code>"quantity": ""</code></td>
@@ -196,7 +196,7 @@
 <td>XLSX examples</td>
 </tr>
 <tr>
-<td><strong>File Path * </strong>(The preview is only for files that are not images)</td>
+<td><strong>File Path *</td>
 <td>String or List</td>
 <td>&nbsp;</td>
 <td><code>"file_path": "C:/Users/Admin/Desktop/NFT/nft_0001.png",</code><br /><code>"file_path": ["C:/Users/Admin/Desktop/NFT/nft_0001.mp4", "C:/Users/Admin/Desktop/NFT/nft_0001-preview.png"],</code></td>
@@ -337,7 +337,7 @@
 <td><code>Polygon</code></td>
 </tr>
 <tr>
-<td>Sale Type (only for Ethereum Blockchain and 1 supply)</td>
+<td>Sale Type</td>
 <td>String</td>
 <td>&nbsp;</td>
 <td><code>"sale_type": "Timed Auction",</code><br /><code>"sale_type": "",</code></td>
@@ -353,7 +353,7 @@
 <td><code>[5, "ETH"]</code><br /><code>[0.25, "MATIC"]</code></td>
 </tr>
 <tr>
-<td>Method (only for "Timed Auction")</td>
+<td>Method</td>
 <td>List[String, Float]</td>
 <td><code>["method", price]</code><br /><code>["method, ""]</code></td>
 <td><code>"method": ["Sell with declining price", 0.002],</code><br /><code>"method": ["Sell to highest bidder", 1.05],</code><br /><code>"method": ["Sell to highest bidder", ""],</code><br /><code>"method": "",</code></td>
@@ -361,7 +361,7 @@
 <td><code>["Sell with declining price", 0.002]</code><br /><code>["Sell to highest bidder", 1.05]</code><br /><code>["Sell to highest bidder", ""]</code></td>
 </tr>
 <tr>
-<td>Duration ("DD-MM-YYYY HH:MM")</td>
+<td>Duration</td>
 <td>List[String, String]<br />List[String]<br />String</td>
 <td><code>["from_date", "to_date"]</code><br /><code>["days/weeks/months"]</code><br /><code>"days/weeks/months"</code></td>
 <td><code>"duration": ["01-01-2022 14:00", "01-04-2022 15:00"],</code><br /><code>"duration": ["1 week"],</code><br /><code>"duration": "1 week",</code><br /><code>"duration": "",</code></td>
@@ -377,7 +377,7 @@
 <td><code>[True, "0xDD135d5be0a23f6daAAE7D2d0580828c9e09402E"]</code><br /><code>[False]</code><br /><code>False</code></td>
 </tr>
 <tr>
-<td><strong>Quantity * (only for 1+ supplies)</strong></td>
+<td><strong>Quantity *</strong></td>
 <td>Integer</td>
 <td>&nbsp;</td>
 <td><code>"quantity": 4</code><br /><code>"quantity": ""</code></td>
@@ -392,32 +392,15 @@
 
 <h2>Explanation of the different details for the listing part</h2>
 
-<li>Read this about your wallet:
-<ul>
-<li>Make sure to <strong>deposit Ethereum (ETH/WETH)</strong> on your wallet before proceeding to the sale on Ethereum. Otherwise the bot will cancel the sale.</li>
-<li>OpenSea needs an <strong>Ethereum</strong> wallet with more than <strong>0.05 ETH</strong>.</li>
-<li>For <strong>Ethereum</strong>, you have to make a first listing manually before using this bot.</li>
-<li>For Polygon, you have to approve once your wallet.</li>
-</ul>
-</li>
-
 <table>
 <tbody>
 <tr>
-<td colspan="15">Ethereum</td>
-<td colspan="7">Polygon</td>
-</tr>
-<tr>
 <td colspan="11">Supply number equal to 1</td>
-<td colspan="4">Supply number higher than 1</td>
-<td colspan="3">Supply number equal to 1</td>
 <td colspan="4">Supply number higher than 1</td>
 </tr>
 <tr>
 <td colspan="3">Fixed Price</td>
 <td colspan="8">Timed Auction</td>
-<td colspan="4"></td>
-<td colspan="3"></td>
 <td colspan="4"></td>
 </tr>
 <tr>
@@ -425,35 +408,33 @@
 <td colspan="4">Sell to highest bidder</td>
 <td colspan="4">Sell with declining price</td>
 <td colspan="4"></td>
-<td colspan="3"></td>
-<td colspan="4"></td>
 </tr>
 <tr>
-<td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 7 days, 1 month, 3 months, 6 months)</td>
-<td>Reserve for a <strong>specific buyer</strong></td>
-<td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 7 days, 1 month, 3 months, 6 months)</td>
-<td><i>(Optional)</i> <strong>Reserve Price</strong> (WETH) greater than 1 WETH and greater than the <strong>Starting Price</strong>.</td>
-<td>Reserve for a <strong>specific buyer</strong></td>
-<td><strong>Starting Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 7 days, 1 month, 3 months, 6 months)</td>
-<td><strong>Ending Price</strong> (ETH) less than the <strong>Starting Price</strong>.</td>
-<td>Reserve for a <strong>specific buyer</strong></td>
+<td><strong>Price</strong></td>
+<td><strong>Duration</strong></td>
+<td><strong>Specific buyer</strong></td>
+<td><strong>Price</strong></td>
+<td><strong>Duration</strong></td>
+<td><i><strong>Reserve price</strong></i></td>
+<td><strong>Specific buyer</strong></td>
+<td><strong>Starting price</strong></td>
+<td><strong>Duration</strong></td>
+<td><strong>Ending price</strong></td>
+<td><strong>Specific buyer</strong></td>
 <td><strong>Quantity</strong></td>
-<td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 7 days, 1 month, 3 months, 6 months)</td>
-<td>Reserve for a <strong>specific buyer</strong></td>
-<td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 7 days, 1 month, 3 months, 6 months)</td>
-<td>Reserve for a <strong>specific buyer</strong></td>
-<td><strong>Quantity</strong></td>
-<td><strong>Price</strong> (ETH)</td>
-<td><strong>Duration</strong> (from a date to an other date <strong>or</strong> 1 day, 3 days, 7 days, 1 month, 3 months, 6 months)</td>
-<td>Reserve for a <strong>specific buyer</strong></td>
+<td><strong>Price</strong></td>
+<td><strong>Duration</strong></td>
+<td><strong>Specific buyer</strong></td>
 </tr>
 </tbody>
 </table>
+
+<ul>
+<li>Make sure to <strong>pay the gas fee for Ethereum</strong> before proceeding to the listing on Ethereum. Otherwise the bot will cancel the sale.</li>
+<li>From a date to an other date ("DD-MM-YYYY HH:MM")<strong>or</strong> 1 day, 3 days, 7 days, 1 month, 3 months, 6 months.</li>
+<li>The reserve price must be greater than 1 ETH and greater than the starting price.</li>
+<li>The ending price must be less than the starting price.</li>
+</ul>
 
 
 <h2>Important things to know</h2>
