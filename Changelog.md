@@ -2,10 +2,14 @@
 
 <hr />
 
+<h3>Version 1.12.5</h3>
+<ul>
+<li>Fixed an issue with the <code>Sale Only</code> displaying <code>NFT is already listed.</code>. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/381">#381</strong></li>
+</ul> 
+
 <h3>Version 1.12.4</h3>
 <ul>
-<li>Fixed problems with properties, levels and stats.</li>
-<li>Fixed an issue with the <code>Sale Only</code> displaying <code>NFT is already listed.</code>.</li>
+<li>Fixed problems with properties, levels and stats. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/381">#381</strong></li>
 </ul> 
 
 <strong>Version 1.12.3</strong>
