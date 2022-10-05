@@ -2,7 +2,13 @@
 
 <hr />
 
-<h3>Version 1.12.3</h3>
+<h3>Version 1.12.4</h3>
+<ul>
+<li>Fixed problems with properties, levels and stats.</li>
+<li>Fixed an issue with the <code>Sale Only</code> displaying <code>NFT is already listed.</code>.</li>
+</ul> 
+
+<strong>Version 1.12.3</strong>
 <ul>
 <li>Fixed problems with the specific time on sale.</li>
 <li>Reduction of the text detection time for the floor price.</li>
