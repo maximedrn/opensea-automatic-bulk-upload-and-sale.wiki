@@ -2,7 +2,13 @@
 
 <hr />
 
-<h3>Version 1.12.5</h3>
+<h3>Version 1.12.6</h3>
+<ul>
+<li>Improved the execution speed of the bot by disabling the loading of writing fonts and some third-parties (for example, Cloudflare, which may prevent the page from blocking the bot at certain times).</li>
+<li>Added headless mode for Google Chrome when credentials are entered in the command prompt.</li>
+</ul> 
+
+<strong>Version 1.12.5</strong>
 <ul>
 <li>Fixed an issue with the <code>Sale Only</code> displaying <code>NFT is already listed.</code>. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/381">#381</strong></li>
 </ul> 
