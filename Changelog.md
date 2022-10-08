@@ -2,7 +2,12 @@
 
 <hr />
 
-<h3>Version 1.12.6</h3>
+<h3>Version 1.12.7</h3>
+<ul>
+<li>Fixed errors with the specific duration.</li>
+</ul> 
+
+<strong>Version 1.12.6</strong>
 <ul>
 <li>Improved the execution speed of the bot by disabling the loading of writing fonts and some third-parties (for example, Cloudflare, which may prevent the page from blocking the bot at certain times).</li>
 <li>Added headless mode for Google Chrome when credentials are entered in the command prompt.</li>
