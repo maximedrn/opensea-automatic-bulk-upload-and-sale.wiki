@@ -2,9 +2,14 @@
 
 <hr />
 
-<h3>Version 1.12.7</h3>
+<h3>Version 1.12.8</h3>
 <ul>
 <li>Fixed errors with the specific duration.</li>
+</ul> 
+
+<strong>Version 1.12.7</strong>
+<ul>
+<li><strike>Fixed errors with the specific duration.</strike></li>
 </ul> 
 
 <strong>Version 1.12.6</strong>
