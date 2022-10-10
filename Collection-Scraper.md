@@ -82,6 +82,16 @@ A <code>node_modules/</code> folder should be created.</li>
 
 <h2>Changelog</h2>
 
+<h3>Version 1.10.0</h3>
+<ul>
+<li>Fixed the crash that occurs when the expected request was not received.</li>
+</ul>
+
+<h3>Version 1.9.0</h3>
+<ul>
+<li>Correction of errors in the analysis of data received by the API.</li>
+</ul>
+
 <h3>Version 1.8.0</h3>
 <ul>
 <li>Fixed the timeout and the <code>lifecyclewatcher.js;108</code> errors by adding a a <code>try/catch</code> in a loop. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/364">#364</a>, <a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/363">#363</a></strong>.</li>
