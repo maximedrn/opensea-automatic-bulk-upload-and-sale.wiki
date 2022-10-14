@@ -2,7 +2,13 @@
 
 <hr />
 
-<h3>Version 1.12.8</h3>
+<h3>Version 1.12.9</h3>
+<ul>
+<li>Fixed OpenSea connection errors due to bear market problems. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/386">#386</a></strong></li>
+<li>Fixed an issue when switching blockchain to Polygon. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/387">#387</a></strong></li>
+</ul> 
+
+<strong>Version 1.12.8</strong>
 <ul>
 <li>Fixed errors with the specific duration.</li>
 </ul> 
