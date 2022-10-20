@@ -2,7 +2,13 @@
 
 <hr />
 
-<h3>Version 1.12.9</h3>
+<h3>Version 1.12.10</h3>
+<ul>
+<li>Fixed the token selection issue.</li>
+<li>Fixed the listing signature error on Polygon.</li>
+</ul> 
+
+<strong>Version 1.12.9</strong>
 <ul>
 <li>Fixed OpenSea connection errors due to bear market problems. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/386">#386</a></strong></li>
 <li>Fixed an issue when switching blockchain to Polygon. <strong><a href="https://github.com/maximedrn/opensea-automatic-bulk-upload-and-sale/issues/387">#387</a></strong></li>
