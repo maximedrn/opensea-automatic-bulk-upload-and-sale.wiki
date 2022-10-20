@@ -6,6 +6,7 @@
 <ul>
 <li>Fixed the token selection issue.</li>
 <li>Fixed the listing signature error on Polygon.</li>
+<li>Improved connection to OpenSea.</li>
 </ul> 
 
 <strong>Version 1.12.9</strong>
