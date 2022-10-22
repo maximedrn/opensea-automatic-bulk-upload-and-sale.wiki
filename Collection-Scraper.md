@@ -84,6 +84,11 @@ A <code>node_modules/</code> folder should be created.</li>
 
 <h3>Version 1.10.0</h3>
 <ul>
+<li>Bug fixes.</li>
+</ul>
+
+<h3>Version 1.10.0</h3>
+<ul>
 <li>Fixed the crash that occurs when the expected request was not received.</li>
 </ul>
 
