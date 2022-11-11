@@ -64,6 +64,11 @@ The metadata file structure for this tool works exactly like a <code>Sale Only</
 
 <h2>Changelog</h2>
 
+<h3>Version 1.3.0</h3>
+<ul>
+<li>Fixed a problem with a click on the "Delete" button (wrong XPATH).</li>
+</ul>
+
 <h3>Version 1.2.0</h3>
 <ul>
 <li>Fixed a problem with a click on the "Delete" button.</li>
