@@ -2,7 +2,15 @@
 
 <hr />
 
-<h3>Version 1.12.10</h3>
+<h3>Version 1.12.11</h3>
+<ul>
+<li>Fixed connection errors with the GeckoDriver.</li>
+<li>Fixed errors with the specific duration with the GeckoDriver.</li>
+<li>Images are now disabled on the GeckoDriver.</li>
+<li>Join me on Telegram <a href="https://t.me/opensea_bulk_upload_and_sale">here</a>!</li>
+</ul> 
+
+<strong>Version 1.12.10</strong>
 <ul>
 <li>Fixed the token selection issue.</li>
 <li>Fixed the listing signature error on Polygon.</li>
