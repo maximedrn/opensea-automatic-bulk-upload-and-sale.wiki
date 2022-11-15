@@ -36,7 +36,7 @@
 <td>&nbsp;</td>
 <td><code>"file_path": "C:/Users/Admin/Desktop/NFT/nft_0001.png",</code><br /><code>"file_path": ["C:/Users/Admin/Desktop/NFT/nft_0001.mp4", "C:/Users/Admin/Desktop/NFT/nft_0001-preview.png"],</code></td>
 <td><code>C:/Users/Admin/Desktop/NFT/nft_0001.png;;</code><br /><code>["C:/Users/Admin/Desktop/NFT/nft_0001.mp4", "C:/Users/Admin/Desktop/NFT/nft_0001-preview.png"];;</code></td>
-<td><code>C:/Users/Admin/Desktop/NFT/nft_0001.png</code><br /><code>["C:/Users/Admin/Desktop/NFT/nft_0001.mp4", "C:/Users/Admin/Desktop/NFT/nft_0001-preview.png"];;</code></td>
+<td><code>C:/Users/Admin/Desktop/NFT/nft_0001.png</code><br /><code>["C:/Users/Admin/Desktop/NFT/nft_0001.mp4", "C:/Users/Admin/Desktop/NFT/nft_0001-preview.png"]</code></td>
 </tr>
 <tr>
 <td><strong>NFT Name *</strong></td>
