@@ -2,7 +2,14 @@
 
 <hr />
 
-<h3>Version 1.12.11</h3>
+<h3>Version 1.12.12</h3>
+<ul>
+<li>Fixed a problem preventing the detection of 404 error pages.</li>
+<li>Drastic improvement when uploading, the tool now waits for the loading icon to disappear before waiting for the URL to change.</li>
+<li>Images are now displayed for reCAPTCHA solvers, except for the bypass. This allows to use the manual solution.</li>
+</ul> 
+
+<strong>Version 1.12.11</strong>
 <ul>
 <li>Fixed connection errors with the GeckoDriver.</li>
 <li>Fixed errors with the specific duration with the GeckoDriver.</li>
