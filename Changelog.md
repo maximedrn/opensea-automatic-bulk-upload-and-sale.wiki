@@ -2,7 +2,13 @@
 
 <hr />
 
-<h3>Version 1.12.12</h3>
+<h3>Version 1.12.13</h3>
+<ul>
+<li>Fixed a counter error that prevented from trying a second time if the connection to MetaMask failed.</li>
+<li>Fixed XPATH errors with the Timed Auction.</li>
+</ul>
+
+<strong>Version 1.12.12</strong>
 <ul>
 <li>Fixed a problem preventing the detection of 404 error pages.</li>
 <li>Drastic improvement when uploading, the tool now waits for the loading icon to disappear before waiting for the URL to change.</li>
