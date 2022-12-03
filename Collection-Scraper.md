@@ -82,6 +82,16 @@ A <code>node_modules/</code> folder should be created.</li>
 
 <h2>Changelog</h2>
 
+<h3>Version 1.11.1</h3>
+<ul>
+<li>Fixed errors with VPNs. VPNs are now compatible.</li>
+</ul>
+
+<h3>Version 1.11.0</h3>
+<ul>
+<li>Fixed an error that prevented files from being created.</li>
+</ul>
+
 <h3>Version 1.10.0</h3>
 <ul>
 <li>Bug fixes.</li>
