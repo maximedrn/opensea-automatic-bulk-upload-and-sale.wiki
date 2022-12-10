@@ -2,7 +2,13 @@
 
 <hr />
 
-<h3>Version 1.12.13</h3>
+<h3>Version 1.12.14</h3>
+<ul>
+<li>Fixed errors with Timed Auctions.</li>
+<li>Fixed an error with the specific buyer.</li>
+</ul>
+
+<strong>Version 1.12.13</strong>
 <ul>
 <li>Fixed a counter error that prevented from trying a second time if the connection to MetaMask failed.</li>
 <li>Fixed XPATH errors with the Timed Auction.</li>
