@@ -431,7 +431,7 @@
 
 <ul>
 <li>Make sure to <strong>pay the gas fee for Ethereum</strong> before proceeding to the listing on Ethereum. Otherwise the bot will cancel the sale.</li>
-<li>From a date to an other date ("DD-MM-YYYY HH:MM")<strong>or</strong> 1 day, 3 days, 7 days, 1 month, 3 months, 6 months.</li>
+<li>From a date to an other date ("DD-MM-YYYY HH:MM") <strong>or</strong> 1 day, 3 days, 7 days, 1 month, 3 months, 6 months.</li>
 <li>The reserve price must be greater than 1 ETH and greater than the starting price.</li>
 <li>The ending price must be less than the starting price.</li>
 </ul>
