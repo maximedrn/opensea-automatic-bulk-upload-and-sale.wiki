@@ -2,6 +2,17 @@
 
 <hr />
 
+<h3>Version 1.12.16</h3>
+<ul>
+<li>Fixed an error that prevented checking if the NFT was listed or not.</li>
+</ul>
+
+<h3>Version 1.12.15</h3>
+<ul>
+<li>Added headless mode compatibility on new versions of Chrome.</li>
+<li>The tool now checks the version of Chrome.</li>
+</ul>
+
 <h3>Version 1.12.14</h3>
 <ul>
 <li>Fixed errors with Timed Auctions.</li>
