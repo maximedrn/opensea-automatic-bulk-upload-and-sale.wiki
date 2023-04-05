@@ -2,7 +2,12 @@
 
 <hr />
 
-<h3>Version 1.12.16</h3>
+<h3>Version 1.12.17</h3>
+<ul>
+<li>Fixed an error preventing to connect to OpenSea.</li>
+</ul>
+
+<strong>Version 1.12.16</strong>
 <ul>
 <li>Fixed an error that prevented checking if the NFT was listed or not.</li>
 <li>Fixed an error that prevented to confirm the adding of properties, levels and stats.</li>
