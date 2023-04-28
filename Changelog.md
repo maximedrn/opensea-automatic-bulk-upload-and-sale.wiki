@@ -2,7 +2,13 @@
 
 <hr />
 
-<h3>Version 1.12.17</h3>
+<h3>Version 1.12.18</h3>
+<ul>
+<li>Fixed an error preventing to connect to OpenSea (Access denied).</li>
+<li>Replaced the default webdriver by the undetected_chromedriver.</li>
+</ul>
+
+<strong>Version 1.12.17</strong>
 <ul>
 <li>Fixed an error preventing to connect to OpenSea.</li>
 </ul>
