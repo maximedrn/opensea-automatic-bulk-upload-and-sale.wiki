@@ -2,9 +2,14 @@
 
 <hr />
 
-<h3>Version 1.12.20</h3>
+<h3>Version 1.12.21</h3>
 <ul>
-<li>Fixed and error with the automatic download of the webdriver (Chrome v115+).</li>
+<li>Fixed errors with Chrome v116+.</li>
+</ul>
+
+<strong>Version 1.12.20</strong>
+<ul>
+<li>Fixed an error with the automatic download of the webdriver (Chrome v115+).</li>
 </ul>
 
 <strong>Version 1.12.19</strong>
