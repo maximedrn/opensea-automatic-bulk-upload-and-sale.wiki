@@ -12,7 +12,7 @@
 <li>Custom Google Chrome profile is too experimental.</li>
 </ul>
 </li>
-<li>The solver option with Yolov5x6 has been removed: the new reCAPTCHAs make this option obsolete.</li>
+<li>The Yolov5x6 solver option has been removed: the new reCAPTCHAs make this option obsolete.</li>
 </ul>
 
 <strong>Version 1.12.21</strong>
