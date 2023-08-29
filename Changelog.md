@@ -9,7 +9,7 @@
 <li>Browser selection option removed: ChromeDriver is selected by default.
 <ul>
 <li>GeckoDriver no longer works (XPATH).</li>
-<li>Custom Google Chrome profile is too experimental)/</li>
+<li>Custom Google Chrome profile is too experimental.</li>
 </ul>
 </li>
 <li>The solver option with Yolov5x6 has been removed: the new reCAPTCHAs make this option obsolete.</li>
