@@ -2,7 +2,20 @@
 
 <hr />
 
-<h3>Version 1.12.21</h3>
+<h3>Version 1.13.0</h3>
+<ul>
+<li>Correction of a possible index error when changing tabs.</li>
+<li>Fixed errors with the MetaMask full-screen extension: the extension has been modified to force popups to open as a tab. <br/ />Changes made: <code>assets/MetaMask.crx</code> -> <code>background-0.js</code> and <code>common-0.js</code>.</li>
+<li>Browser selection option removed: ChromeDriver is selected by default.
+<ul>
+<li>GeckoDriver no longer works (XPATH).</li>
+<li>Custom Google Chrome profile is too experimental)/</li>
+</ul>
+</li>
+<li>The solver option with Yolov5x6 has been removed: the new reCAPTCHAs make this option obsolete.</li>
+</ul>
+
+<strong>Version 1.12.21</strong>
 <ul>
 <li>Fixed errors with Chrome v116+.</li>
 </ul>
